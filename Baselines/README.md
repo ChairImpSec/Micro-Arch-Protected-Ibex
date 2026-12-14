@@ -22,7 +22,7 @@ them are local paths and have to be adapted).
   using Cadence Genus and the f130LL library; those are a different flow. The
   numbers in Table 1 are the Nangate re-synthesis from this directory.
 * **eLIMInate**: based on the upstream Ibex commit
-  `05ef0e67eb5eb767a5091e6ff9c5e69afba28a9d`; the ISE/ASIC area result is from
+  `35f19d0e13ee8bc016c6530ae54391b6fa7326e6`; the ISE/ASIC area result is from
   the eLIMInate design of [CPW24]. The eLIMInate paper itself only reports FPGA
   resource usage.
 
