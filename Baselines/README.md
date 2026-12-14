@@ -21,7 +21,7 @@ them are local paths and have to be adapted).
   The COCO paper's own Table 2 reports 20.2 kGE (base) and 22.1 kGE (secured)
   using Cadence Genus and the f130LL library; those are a different flow. The
   numbers in Table 1 are the Nangate re-synthesis from this directory.
-* **eLIMInate**: based on the upstream Ibex commit
+* **eLIMInate**: <https://github.com/scarv/eliminate.git>, commit
   `35f19d0e13ee8bc016c6530ae54391b6fa7326e6`; the ISE/ASIC area result is from
   the eLIMInate design of [CPW24]. The eLIMInate paper itself only reports FPGA
   resource usage.
