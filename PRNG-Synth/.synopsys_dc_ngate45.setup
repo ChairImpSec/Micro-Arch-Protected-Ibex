@@ -1,0 +1,25 @@
+# Design Compiler setup for the PRNG / memory synthesis runs.
+# Nangate 45nm fast corner (bundled in ../Synopsys/lib/nangate_45nm) or NANGATE_DIR.
+set company  "EmSec"
+set designer [expr {[info exists ::env(USER)] ? $::env(USER) : "user"}]
+set synthetic_library [list standard.sldb dw_foundation.sldb]
+if {[info exists ::env(NANGATE_DIR)] && $::env(NANGATE_DIR) ne ""} {
+    set std_cell_path $::env(NANGATE_DIR)
+} elseif {[file exists ../Synopsys/lib/nangate_45nm/NangateopenCellLibrary_fast.db]} {
+    set std_cell_path ../Synopsys/lib/nangate_45nm
+} else {
+    set std_cell_path "/opt/nangate45"
+}
+set std_cell_lib "NANG45"
+set _nangate_libs {}
+foreach _corner {fast typical slow} {
+    set _f "$std_cell_path/NangateopenCellLibrary_${_corner}.db"
+    if {[file exists $_f]} { lappend _nangate_libs $_f }
+}
+if {[llength $_nangate_libs] == 0} { error "No Nangate .db under '$std_cell_path'" }
+set target_library $_nangate_libs
+set link_library [concat [list "*"] $target_library $synthetic_library]
+set search_path [concat $search_path $std_cell_path]
+set_app_var alib_library_analysis_path ./SYN/WORK
+define_design_lib WORK -path ./SYN/WORK
+set sh_enable_page_mode false

@@ -6,6 +6,8 @@ It is based on upstream Ibex commit
 [`05ef0e67`](https://github.com/lowRISC/ibex/commit/05ef0e67eb5eb767a5091e6ff9c5e69afba28a9d).
 All changes relative to upstream are shown in
 [this diff](https://github.com/ChairImpSec/Micro-Arch-Protected-Ibex/compare/05ef0e67eb5eb767a5091e6ff9c5e69afba28a9d...main).
+The artifact is available at
+<https://github.com/ChairImpSec/Micro-Arch-Protected-Ibex>.
 
 ## Repository Structure
 
@@ -14,6 +16,11 @@ All changes relative to upstream are shown in
 | [`rtl/`](rtl) | Ibex core RTL, extended with the countermeasures |
 | [`synthesis_system/`](synthesis_system) | System used for evaluation: core, memories, memory encryption (`mem_crypt`) and the FPGA wrapper |
 | [`firmware/`](firmware) | Bare-metal test programs (see [Firmware](#firmware)) |
+| [`Synopsys/`](Synopsys) | Design Compiler flow, netlists and area/timing reports (see [ASIC Synthesis](#asic-synthesis)) |
+| [`Prolead/`](Prolead) | PROLEAD gate/memory library and AES evaluation configuration |
+| [`Baselines/`](Baselines) | Area reports of the baseline, COCO and eLIMInate designs used in Table 1 |
+| [`PRNG-Synth/`](PRNG-Synth) | Trivium/LFSR PRNG and memory/OpenRAM synthesis (Table 2 and §5.1) |
+| [`scripts/`](scripts) | One reproduction script per non-SCA result of the paper |
 | [`generate_rtl.sh`](generate_rtl.sh) | Collects the RTL sources of the synthesis system for synthesis |
 
 Everything else is inherited unchanged from upstream Ibex.
@@ -25,7 +32,8 @@ For general documentation of the core, refer to the [Ibex user manual](https://i
 * Python 3 (`pip3 install -r python-requirements.txt`)
 * A `riscv32-none-elf` GCC toolchain for the firmware.
   Each firmware directory provides a Nix environment (`nix develop` or `nix-shell`) that supplies it.
-* For the results in our work: Synopsys Design Compiler with the Nangate 45 nm library and Xilinx Vivado 2025.2 were used.
+* For the results in our work: Synopsys Design Compiler with the Nangate 45 nm library (the fast-corner `.db` is bundled in [`Synopsys/lib/nangate_45nm/`](Synopsys/lib/nangate_45nm)) and Xilinx Vivado 2025.2 were used.
+* (optional) For the golden sample reference sequence, QEMU is required.
 
 ## Building
 
@@ -45,38 +53,112 @@ To use a different program, change `INIT_FILE` in
 ### ASIC Synthesis
 
 The FuseSoC core `lowrisc:ibex:synthesis_system` describes the full system.
-The results in our work were produced with Synopsys Design Compiler:
+The results in our work were produced with Synopsys Design Compiler and the
+Nangate 45 nm library.
 
 ```sh
-./generate_rtl.sh
+./generate_rtl.sh        # FuseSoC --setup + vc_to_tcl.py -> ibex_sources.tcl
+cd Synopsys
+# optional: export NANGATE_DIR=/path/to/nangate_45nm  (default: bundled fast corner)
+
+./start_synthesis.sh        # full system, top = vivado_wrapper
+./start_synthesis.sh cpu    # CPU only,    top = vivado_cpu
 ```
 
-This runs the FuseSoC lint target to resolve the source list and then writes `ibex_sources.tcl`,
-which can be sourced in Design Compiler to read all RTL files, include directories and defines.
+The same commands without the wrapper script are
+`dc_shell -64bit -f syn.tcl` and `dc_shell -64bit -f syn_cpu.tcl`, run from
+`Synopsys/`. `generate_rtl.sh` resolves the source list from the FuseSoC core
+and writes `ibex_sources.tcl`, which is sourced by Design Compiler to read all
+RTL files, include directories and defines. Reports and netlists are written to
+`Synopsys/RPT/` and `Synopsys/GATE/`. Note that `report_area` returns **µm²**;
+`GE = area / area(NAND2_X1)` with the NAND2_X1 area from the same library
+(`0.798 µm²` for Nangate 45). Table 1 in the paper is in µm² — see
+[`Synopsys/TABLE1_UNITS.md`](Synopsys/TABLE1_UNITS.md) for the comparison with
+the COCO/eLIMInate reports and the GE-converted values.
+
+During the synthesis, the CPU can be configured by using the toplevel parameters (e.g. by configuring them in synopsys, see [tcl script](Synopsys/syn.tcl)). We tested all multiplier variants during our internal tests, the plots and tables in the paper have been generated using no multiplier, as this setting was available for all implementations in the comparion and also kept the baseline area requirement lower, avoiding inflation in the reported area numbers and thereby reducing relative differences. In the default configuration (`RV32MNone`) the multiplier/divider is not instantiated.
 
 ### FPGA
 
-For FPGA targets, we first synthesized the CPU with Design Compiler.
-We then imported the resulting netlist into Vivado 2025.2 and replaced the Nangate 45 cells
-with FPGA equivalents ([`synthesis_system/rtl/*_gate.v`, `*_cell.v`](synthesis_system/rtl)).
-The top level module for vivado is [`vivado_wrapper.sv`](synthesis_system/rtl/vivado_wrapper.sv), while the top level module for synopsys is [`vivado_cpu.sv`](synthesis_system/rtl/vivado_cpu.sv).
+For FPGA targets, we wanted to use the same leakage behavior as in our simulation, so we used the ASIC netlist generated by Synopsys ([`Synopsys/GATE/vivado_wrapper_mapped.v`](Synopsys/GATE/vivado_wrapper_mapped.v)) as the basis for our FPGA synthesis. Naturally, the Nangate 45 cells cannot be placed on the FPGA directly, so we provide a behavioral description of each cell in [`Gates.v`](Synopsys/Gates.v). By setting the "keep hierarchy" flag, Vivado will use one LUT per Nangate 45 cell.
+Some cells already have FPGA equivalents, e.g. clock gating can be done by using registers with enable signals ([`synthesis_system/rtl/*_gate.v`, `*_cell.v`](synthesis_system/rtl)). We provide a [script](Synopsys/unified_patch.py) which replaces the respective primitives in the netlist and instantiates BRAM replacing the blackbox memory.
+The Synopsys step can also be omitted, as the Vivado synthesis can be performed directly on the RTL files, but we will not make any claims with regard to side-channel security in this case.
+
+The two top levels are used for different purposes:
+
+* [`synthesis_system/rtl/vivado_wrapper.sv`](synthesis_system/rtl/vivado_wrapper.sv) is the complete evaluation system (CPU, ROM, RAM, framework/MMIO registers). It is the top level of the FPGA build and of the full-system ASIC synthesis.
+* [`synthesis_system/rtl/vivado_cpu.sv`](synthesis_system/rtl/vivado_cpu.sv) contains only the CPU and its bus. It is instantiated inside `vivado_wrapper` and is the top level used for the area/latency comparison with other cores (Table 1 in the paper).
+
+`Synopsys/syn.tcl` synthesizes `vivado_wrapper`; `Synopsys/syn_cpu.tcl` synthesizes `vivado_cpu`.
+
+The FPGA flow is documented through [`Synopsys/Gates.v`](Synopsys/Gates.v),
+[`Synopsys/unified_patch.py`](Synopsys/unified_patch.py) and
+[`synthesis_system/rtl/vivado_wrapper.sv`](synthesis_system/rtl/vivado_wrapper.sv).
+The board-specific Vivado project, constraints and bitstream (Sakura-X target)
+are **not** included; the FPGA side-channel measurements are outside the scope
+of this artifact.
+
+## Reproducing the results
+
+[`scripts/`](scripts) contains one script per non-SCA result of the paper
+(Table 1, Table 2, Figure 7(d), §5.2 frequency, §5.1 PRNG). From the committed
+reports they run in seconds; `--run` re-synthesizes:
+
+```sh
+./scripts/reproduce_all.sh            # all results from the committed reports
+./scripts/reproduce_all.sh --run      # re-run the syntheses (needs DC)
+```
+
+The PROLEAD result (Figure 7(d)) additionally needs the extended PROLEAD fork
+and a configured compact config (see [`scripts/README.md`](scripts/README.md)
+and [`Prolead/README.md`](Prolead/README.md)). The library and AES config can be
+sanity-checked with 64 simulations:
+
+```sh
+PROLEAD=prolead/result/bin/prolead ./scripts/prolead_sanity.sh
+```
+
+The SCA measurements (Figures 7(a–c) and 8) are not reproduced.
 
 ## Firmware
 
 Each directory under [`firmware/`](firmware) is a self-contained program with its own `Makefile`, linker script and startup code.
 Running `make` produces `firmware.elf`, `.bin`, `.vmem`, `.mem` (ROM image) and a disassembly listing `.s`.
+The `firmware.mem` ROM images are kept in the repository for reproducibility of the
+paper's evaluation; `flake.lock` pins the firmware toolchain. If you rebuild with a
+different compiler, the image (and the PROLEAD `INIT` in `Prolead/default_library.json`)
+changes; regenerate the latter with `python3 Prolead/update_library.py`.
 
 | Directory | Description |
 | --------- | ----------- |
 | [`aes/`](firmware/aes) | First-order masked AES (Rivain–Prouff S-box), based on the [PROLEAD](https://github.com/ChairImpSec/PROLEAD) examples |
 | [`compact/`](firmware/compact) | A compact test to test specific worst case scenarios |
 | [`memory_test/`](firmware/memory_test) | Memory access-pattern leakage test |
-| [`instr_test/`](firmware/instr_test) | Instruction functional test; `make qemu` runs it on QEMU |
+| [`instr_test/`](firmware/instr_test) | Instruction functional test; `make qemu` runs it on QEMU, in order to create a "golden sample" in regards to functional correctness. The current build produces the golden signature `0xDDC9CA3B`. |
+
+
+## PROLEAD
+For the PROLEAD evaluation, we used the configuration and library provided in
+[`Prolead/`](Prolead/). The extended PROLEAD (generic memory support) is not
+included here because of its size; it is published at
+[`ChairImpSec/PROLEAD@hw_sw_co_design`](https://github.com/ChairImpSec/PROLEAD/tree/hw_sw_co_design)
+(commit `ad81e6c`). See [`Prolead/README.md`](Prolead/README.md) for how to
+obtain it and how to regenerate the memory `INIT` image after rebuilding the
+firmware:
+
+```sh
+python3 Prolead/update_library.py
+```
+
+The memory sizes used by the library (`MEMSIZE8192` ROM, `MEMSIZE1536` RAM)
+must match `ROM_DEPTH` / `RAM_DEPTH` in
+[`synthesis_system/rtl/vivado_wrapper.sv`](synthesis_system/rtl/vivado_wrapper.sv).
 
 
 ## Publications
 
-*Coming soon.*
+[Hardware-Level Mitigation of Micro-Architectural Leakages in Embedded Processors](https://eprint.iacr.org/2026/2478). The relevant files for the paper are mapped in [PaperSectionsMap.md](PaperSectionsMap.md).
+The artifact is available at <https://github.com/ChairImpSec/Micro-Arch-Protected-Ibex>.
 
 ## Contact and Support
 
@@ -100,3 +182,6 @@ Each file states its license in an `SPDX-License-Identifier` header, and the ful
 | [`synthesis_system/rtl/cipher_beanie.sv`](synthesis_system/rtl/cipher_beanie.sv), [`synthesis_system/rtl/tweakey.sv`](synthesis_system/rtl/tweakey.sv) | [BEANIE reference hardware](https://github.com/NXP-Research/beanie_cipher), NXP | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
 | [`firmware/aes/main.c`](firmware/aes/main.c) | [PROLEAD](https://github.com/ChairImpSec/PROLEAD) AES example (Rivain–Prouff masked AES) | [BSD-3-Clause](LICENSES/BSD-3-Clause.txt) |
 | [`firmware/compact/aes_sbox.S`](firmware/compact/aes_sbox.S) | [coco-alma](https://github.com/IAIK/coco-alma), IAIK, Graz University of Technology | [Apache-2.0](LICENSE) |
+| [`Synopsys/Gates.v`](Synopsys/Gates.v) | Knichel, Moradi, Müller, Sasdrich ([ePrint 2021/569](https://eprint.iacr.org/2021/569)) | [BSD-3-Clause](LICENSES/BSD-3-Clause.txt) |
+| [`PRNG-Synth/HDL/RTL/ram_1p.v`](PRNG-Synth/HDL/RTL/ram_1p.v), [`ram_1p_secure.v`](PRNG-Synth/HDL/RTL/ram_1p_secure.v), [`FF_Memory.sv`](PRNG-Synth/HDL/RTL/FF_Memory.sv), [`CoCo_SecureMemory.sv`](PRNG-Synth/HDL/RTL/CoCo_SecureMemory.sv), [`Baselines/coco/*_sv2v.v`](Baselines/coco) | [coco-ibex](https://github.com/isec-tugraz/coco-ibex) | [Apache-2.0](LICENSE) |
+| [`Synopsys/lib/nangate_45nm/NangateopenCellLibrary_fast.db`](Synopsys/lib) | Nangate 45 nm Open Cell Library (Si2/FreePDK45) | [Apache-2.0](LICENSE) |

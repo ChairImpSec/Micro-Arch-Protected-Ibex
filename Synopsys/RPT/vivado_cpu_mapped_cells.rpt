@@ -1,0 +1,32 @@
+ 
+****************************************
+Report : cell
+Design : vivado_cpu
+Version: W-2024.09-SP2
+Date   : Mon Dec 14 12:03:25 2026
+****************************************
+
+Attributes:
+    b - black box (unknown)
+    h - hierarchical
+    n - noncombinational
+    p - parameterized
+    r - removable
+    u - contains unmapped logic
+
+Cell                      Reference       Library             Area  Attributes
+--------------------------------------------------------------------------------
+U23                       NOR2_X1         NangateOpenCellLibrary 0.798000
+U25                       AND2_X1         NangateOpenCellLibrary 1.064000
+U26                       AND2_X1         NangateOpenCellLibrary 1.064000
+U27                       AND2_X1         NangateOpenCellLibrary 1.064000
+U28                       AND2_X1         NangateOpenCellLibrary 1.064000
+U29                       INV_X1          NangateOpenCellLibrary 0.532000
+U33                       INV_X1          NangateOpenCellLibrary 0.532000
+U34                       NOR2_X1         NangateOpenCellLibrary 0.798000
+U35                       AND2_X1         NangateOpenCellLibrary 1.064000
+u_bus                     bus_NrDevices4_NrHosts1_DataWidth32_AddressWidth32 606.480001 h, n, p
+u_top                     ibex_top_0_00000000_00000004_00000000_00000028_0_0_0_0_0_0_0_0_0_0_0_0_00100000_00000003_00100000_00100000 30746.408410 h, n, p
+--------------------------------------------------------------------------------
+Total 11 cells                                            31360.868411
+1

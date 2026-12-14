@@ -1,0 +1,87 @@
+ 
+****************************************
+Report : reference
+Design : vivado_wrapper
+Version: W-2024.09-SP2
+Date   : Mon Dec 14 14:01:11 2026
+****************************************
+
+Attributes:
+    b - black box (unknown)
+   bo - allows boundary optimization
+    d - dont_touch
+   mo - map_only
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    s - synthetic operator
+    u - contains unmapped logic
+
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AND2_X1            NangateOpenCellLibrary     1.064000       4     4.256000
+AND4_X1            NangateOpenCellLibrary     1.596000       1     1.596000
+AND_gate_N32_195                  1.064000       1      1.064000  h
+AND_gate_N32_196                  1.064000       1      1.064000  h
+AND_gate_N32_197                 34.048000       1     34.048000  h
+AND_gate_N32_198                 34.048000       1     34.048000  h
+AND_gate_N32_199                 34.048000       1     34.048000  h
+AND_gate_N32_200                 34.048000       1     34.048000  h
+AND_gate_N32_201                 34.048000       1     34.048000  h
+AND_gate_N32_202                 34.048000       1     34.048000  h
+AND_gate_N32_203                 34.048000       1     34.048000  h
+AND_gate_N32_204                 34.048000       1     34.048000  h
+AND_gate_N32_205                 34.048000       1     34.048000  h
+AND_gate_N32_206                 34.048000       1     34.048000  h
+AND_gate_N32_207                 34.048000       1     34.048000  h
+AND_gate_N32_208                 34.048000       1     34.048000  h
+AND_gate_N32_209                 34.048000       1     34.048000  h
+AND_gate_N32_210                 34.048000       1     34.048000  h
+AND_gate_N32_211                 34.048000       1     34.048000  h
+AND_gate_N32_212                 34.048000       1     34.048000  h
+AND_gate_N32_213                 34.048000       1     34.048000  h
+AND_gate_N32_214                 34.048000       1     34.048000  h
+AND_gate_N32_215                 34.048000       1     34.048000  h
+AND_gate_N32_216                 34.048000       1     34.048000  h
+AND_gate_N32_217                 34.048000       1     34.048000  h
+AND_gate_N32_218                 34.048000       1     34.048000  h
+AND_gate_N32_219                 34.048000       1     34.048000  h
+AND_gate_N32_220                 34.048000       1     34.048000  h
+AND_gate_N32_221                 34.048000       1     34.048000  h
+BUF_X4             NangateOpenCellLibrary     1.862000       1     1.862000
+DFFE_cell_N1_0                    9.044000       1      9.044000  h, n
+DFFE_cell_N1_5                    9.044000       1      9.044000  h, n
+DFFE_cell_N32_0                 206.948006       1    206.948006  h, n
+DFFE_cell_N32_56                208.012006       1    208.012006  h, n
+DFFE_cell_N32_57                208.012006       1    208.012006  h, n
+DFFE_cell_N32_58                207.746006       1    207.746006  h, n
+DFFE_cell_N32_59                207.746006       1    207.746006  h, n
+DFFE_cell_N32_60                207.746006       1    207.746006  h, n
+DFFE_cell_N32_61                207.746006       1    207.746006  h, n
+DFFE_cell_N32_62                206.948006       1    206.948006  h, n
+DFFE_cell_N512                 3291.750093       1   3291.750093  h, n
+DFFR_X1            NangateOpenCellLibrary     5.320000      58   308.560010 n
+DFFR_cell_N32                   171.038005       1    171.038005  h, n
+DFFS_X1            NangateOpenCellLibrary     5.320000       1     5.320000 n
+INV_X1             NangateOpenCellLibrary     0.532000      12     6.384000
+INV_X4             NangateOpenCellLibrary     1.330000       1     1.330000
+INV_X8             NangateOpenCellLibrary     2.394000       1     2.394000
+NAND2_X1           NangateOpenCellLibrary     0.798000      33    26.333999
+NAND3_X1           NangateOpenCellLibrary     1.064000      44    46.816000
+NAND4_X1           NangateOpenCellLibrary     1.330000      33    43.890001
+NOR2_X1            NangateOpenCellLibrary     0.798000      63    50.273999
+NOR3_X1            NangateOpenCellLibrary     1.064000       4     4.256000
+NOR4_X1            NangateOpenCellLibrary     1.330000     201   267.330009
+OR2_X1             NangateOpenCellLibrary     1.064000       4     4.256000
+OR3_X1             NangateOpenCellLibrary     1.330000       1     1.330000
+OR4_X1             NangateOpenCellLibrary     1.596000       3     4.788000
+XOR2_X1            NangateOpenCellLibrary     1.596000       1     1.596000
+enc_memory_0050524e47_BRAM_1536   921.956019       1   921.956019 b, h, n
+memory_MEM_STYLEBRAM_DEPTH8192_CLEAR_ON_RESET0_205242    10.640000       1    10.640000 b, h, n
+prim_buf_Width32_0                0.000000       1      0.000000  h
+prim_buf_Width32_5                0.000000       1      0.000000  h
+prim_buf_Width32_6                0.000000       1      0.000000  h
+vivado_cpu                    31503.976441       1  31503.976441  h, n
+-----------------------------------------------------------------------------
+Total 63 references                                 39214.252634
+1

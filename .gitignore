@@ -26,12 +26,37 @@ vendor/
 
 # Firmware build output (matched by name: core.ignorecase would make
 # "*.s" also hide the crt0.S/aes_sbox.S sources)
-firmware/*/firmware.*
+# Keep firmware.mem: it is the ROM image loaded by the synthesis system and
+# by PROLEAD. Keep flake.lock: it pins the firmware toolchain.
+firmware/*/firmware.elf
+firmware/*/firmware.bin
+firmware/*/firmware.map
+firmware/*/firmware.vmem
+firmware/*/firmware.s
 firmware/*/*.o
-
-flake.lock
 
 ibex_sources.tcl
 
+# Synopsys Design Compiler intermediates (netlists and reports are kept)
+Synopsys/DB/*.ddc
+Synopsys/WORK/*
+!Synopsys/WORK/.gitkeep
+Synopsys/RPT/dc_shell_*.log
+Synopsys/TIM/*.sdf
+Synopsys/SDC/*
+!Synopsys/SDC/.gitkeep
+
 # Verilator build output
 obj_dir/
+
+# Vivado / ISE build output (bitstreams are kept separately)
+
+# Full baseline checkouts (large; only the small reports are in Baselines/)
+COCO/
+ibex_eliminate/
+
+# PROLEAD fork checkout (published separately, see Prolead/README.md)
+prolead/
+
+# Local copy of the published PROLEAD snapshot (published separately)
+prolead-public/

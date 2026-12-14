@@ -1,0 +1,58 @@
+ 
+****************************************
+Report : area
+Design : ibex_core
+Version: W-2024.09-SP2
+Date   : Mon Dec 14 13:32:37 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: $NANGATE_DIR/NangateopenCellLibrary_fast.db)
+
+Number of ports:                         4472
+Number of nets:                         17795
+Number of cells:                        13553
+Number of combinational cells:          11732
+Number of sequential cells:              1798
+Number of macros/black boxes:               0
+Number of buf/inv:                        737
+Number of references:                      11
+
+Combinational area:              11966.275885
+Buf/Inv area:                      473.213998
+Noncombinational area:            9343.250213
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                 21309.526098
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ----------------------------- 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-  Black-
+                                  Total       Total    national    national   boxes   Design
+--------------------------------  ----------  -------  ----------  ---------  ------  -----------------------------------------------------------------
+ibex_core                         21309.5261    100.0     15.4280     5.3200  0.0000  ibex_core
+cs_registers_i                     5022.8780     23.6   1892.5900  1585.3601  0.0000  ibex_cs_registers_0_0_0_00000000_00000028_0_00000000_00000004_0_0
+cs_registers_i/mcycle_counter_i     769.8040      3.6    429.3240   340.4800  0.0000  ibex_counters_MaxNumCounters1_NumCounters1_CounterWidth64_0
+cs_registers_i/minstret_counter_i   775.1240      3.6    434.6440   340.4800  0.0000  ibex_counters_MaxNumCounters1_NumCounters1_CounterWidth64_1
+ex_block_i                         1137.9480      5.3      0.0000     0.0000  0.0000  ibex_ex_block_0_0_0_fast
+ex_block_i/alu_i                   1137.9480      5.3   1137.9480     0.0000  0.0000  ibex_alu_0
+id_stage_i                         1048.3060      4.9    358.3020    10.6400  0.0000  ibex_id_stage_0_0_0_0_0_0
+id_stage_i/controller_i             475.3420      2.2    420.8120    54.5300  0.0000  ibex_controller_0
+id_stage_i/decoder_i                204.0220      1.0    204.0220     0.0000  0.0000  ibex_decoder_0_0_0_0
+if_stage_i                         3024.1539     14.2    396.8720   463.3720  0.0000  ibex_if_stage_1a110800_1a110808_0_0
+if_stage_i/compressed_decoder_i     229.8240      1.1    229.8240     0.0000  0.0000  ibex_compressed_decoder
+if_stage_i/gen_prefetch_buffer.prefetch_buffer_i  1934.0860     9.1   325.5840  303.2400 0.0000 ibex_prefetch_buffer
+if_stage_i/gen_prefetch_buffer.prefetch_buffer_i/fifo_i  1305.2620     6.1   699.3140  605.9480 0.0000 ibex_fetch_fifo_00000002
+load_store_unit_i                   932.0640      4.4    575.6240   356.4400  0.0000  ibex_load_store_unit
+register_file_i                   10061.1841     47.2   4783.7440  5277.4402  0.0000  ibex_register_file_0_32
+wb_stage_i                           62.2440      0.3     62.2440     0.0000  0.0000  ibex_wb_stage_0
+--------------------------------  ----------  -------  ----------  ---------  ------  -----------------------------------------------------------------
+Total                                                  11966.2759  9343.2502  0.0000
+
+1

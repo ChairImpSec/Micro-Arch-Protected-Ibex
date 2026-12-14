@@ -1,0 +1,402 @@
+ 
+****************************************
+Report : timing
+        -path end
+        -delay max
+        -sort_by group
+Design : ibex_top
+Version: W-2024.09-SP2
+Date   : Sun Apr 12 17:18:40 2026
+****************************************
+
+Operating Conditions: fast   Library: NangateOpenCellLibrary
+Wire Load Model Mode: top
+
+Endpoint                         Path Delay     Path Required     Slack
+------------------------------------------------------------------------
+data_wdata_o[22] (out)              4.59 r        infinity     infinity
+data_wdata_o[9] (out)               4.58 r        infinity     infinity
+data_wdata_o[13] (out)              4.57 r        infinity     infinity
+data_wdata_o[17] (out)              4.55 f        infinity     infinity
+data_wdata_o[26] (out)              4.55 f        infinity     infinity
+data_wdata_o[21] (out)              4.54 r        infinity     infinity
+data_wdata_o[8] (out)               4.54 f        infinity     infinity
+data_wdata_o[4] (out)               4.53 r        infinity     infinity
+data_wdata_o[0] (out)               4.53 f        infinity     infinity
+data_wdata_o[18] (out)              4.53 f        infinity     infinity
+data_wdata_o[14] (out)              4.53 r        infinity     infinity
+data_wdata_o[30] (out)              4.52 r        infinity     infinity
+data_wdata_o[12] (out)              4.52 r        infinity     infinity
+data_wdata_o[23] (out)              4.51 r        infinity     infinity
+data_wdata_o[2] (out)               4.51 f        infinity     infinity
+data_wdata_o[24] (out)              4.50 r        infinity     infinity
+data_wdata_o[20] (out)              4.50 f        infinity     infinity
+data_wdata_o[16] (out)              4.49 f        infinity     infinity
+data_wdata_o[27] (out)              4.49 f        infinity     infinity
+data_wdata_o[5] (out)               4.49 f        infinity     infinity
+data_wdata_o[3] (out)               4.49 r        infinity     infinity
+data_wdata_o[25] (out)              4.49 r        infinity     infinity
+data_wdata_o[7] (out)               4.48 f        infinity     infinity
+data_wdata_o[28] (out)              4.48 f        infinity     infinity
+data_wdata_o[29] (out)              4.47 f        infinity     infinity
+data_wdata_o[11] (out)              4.46 r        infinity     infinity
+data_wdata_o[15] (out)              4.46 r        infinity     infinity
+data_wdata_o[31] (out)              4.46 f        infinity     infinity
+data_wdata_o[1] (out)               4.46 r        infinity     infinity
+data_wdata_o[6] (out)               4.44 f        infinity     infinity
+data_wdata_o[19] (out)              4.44 f        infinity     infinity
+data_wdata_o[10] (out)              4.40 f        infinity     infinity
+instr_addr_o[31] (out)              3.74 f        infinity     infinity
+instr_addr_o[30] (out)              3.68 f        infinity     infinity
+instr_addr_o[29] (out)              3.60 f        infinity     infinity
+data_addr_o[31] (out)               3.59 r        infinity     infinity
+instr_addr_o[28] (out)              3.54 f        infinity     infinity
+data_addr_o[30] (out)               3.52 r        infinity     infinity
+instr_addr_o[27] (out)              3.47 f        infinity     infinity
+data_addr_o[29] (out)               3.44 r        infinity     infinity
+instr_addr_o[26] (out)              3.38 f        infinity     infinity
+data_addr_o[28] (out)               3.38 r        infinity     infinity
+instr_addr_o[25] (out)              3.32 f        infinity     infinity
+data_addr_o[27] (out)               3.30 r        infinity     infinity
+instr_addr_o[24] (out)              3.24 f        infinity     infinity
+data_addr_o[26] (out)               3.23 r        infinity     infinity
+instr_addr_o[23] (out)              3.17 f        infinity     infinity
+data_addr_o[25] (out)               3.16 r        infinity     infinity
+instr_addr_o[22] (out)              3.10 f        infinity     infinity
+data_addr_o[24] (out)               3.09 r        infinity     infinity
+instr_addr_o[21] (out)              3.02 f        infinity     infinity
+data_addr_o[23] (out)               3.01 r        infinity     infinity
+instr_addr_o[20] (out)              2.96 f        infinity     infinity
+data_addr_o[22] (out)               2.95 r        infinity     infinity
+instr_addr_o[19] (out)              2.88 f        infinity     infinity
+data_addr_o[21] (out)               2.87 r        infinity     infinity
+instr_addr_o[18] (out)              2.81 f        infinity     infinity
+data_addr_o[20] (out)               2.80 r        infinity     infinity
+instr_addr_o[17] (out)              2.73 f        infinity     infinity
+data_addr_o[19] (out)               2.73 r        infinity     infinity
+instr_addr_o[16] (out)              2.67 f        infinity     infinity
+data_addr_o[18] (out)               2.66 r        infinity     infinity
+data_addr_o[17] (out)               2.58 r        infinity     infinity
+instr_addr_o[15] (out)              2.58 f        infinity     infinity
+data_addr_o[16] (out)               2.51 r        infinity     infinity
+instr_addr_o[14] (out)              2.51 f        infinity     infinity
+instr_addr_o[13] (out)              2.43 f        infinity     infinity
+data_addr_o[15] (out)               2.42 r        infinity     infinity
+instr_addr_o[12] (out)              2.36 f        infinity     infinity
+data_addr_o[14] (out)               2.35 r        infinity     infinity
+instr_addr_o[11] (out)              2.31 f        infinity     infinity
+data_addr_o[13] (out)               2.28 r        infinity     infinity
+instr_addr_o[10] (out)              2.23 f        infinity     infinity
+data_addr_o[12] (out)               2.20 r        infinity     infinity
+instr_addr_o[9] (out)               2.15 f        infinity     infinity
+data_addr_o[11] (out)               2.15 r        infinity     infinity
+instr_addr_o[8] (out)               2.08 f        infinity     infinity
+data_addr_o[10] (out)               2.08 r        infinity     infinity
+data_addr_o[9] (out)                2.00 r        infinity     infinity
+instr_addr_o[7] (out)               1.98 f        infinity     infinity
+data_addr_o[8] (out)                1.93 r        infinity     infinity
+instr_addr_o[6] (out)               1.90 f        infinity     infinity
+data_addr_o[7] (out)                1.85 r        infinity     infinity
+instr_addr_o[5] (out)               1.84 f        infinity     infinity
+data_be_o[2] (out)                  1.81 r        infinity     infinity
+instr_addr_o[4] (out)               1.78 f        infinity     infinity
+data_addr_o[6] (out)                1.77 r        infinity     infinity
+data_be_o[3] (out)                  1.76 r        infinity     infinity
+data_be_o[1] (out)                  1.71 r        infinity     infinity
+data_addr_o[5] (out)                1.70 r        infinity     infinity
+instr_addr_o[3] (out)               1.69 f        infinity     infinity
+data_addr_o[4] (out)                1.64 r        infinity     infinity
+instr_addr_o[2] (out)               1.61 f        infinity     infinity
+data_be_o[0] (out)                  1.55 f        infinity     infinity
+data_addr_o[3] (out)                1.55 r        infinity     infinity
+data_addr_o[2] (out)                1.48 r        infinity     infinity
+instr_req_o (out)                   1.28 f        infinity     infinity
+double_fault_seen_o (out)           0.79 f        infinity     infinity
+data_req_o (out)                    0.76 r        infinity     infinity
+data_we_o (out)                     0.61 r        infinity     infinity
+core_sleep_o (out)                  0.31 r        infinity     infinity
+crash_dump_o[next_pc][1] (out)      0.09 r        infinity     infinity
+crash_dump_o[current_pc][1] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[next_pc][29] (out)     0.08 r        infinity     infinity
+crash_dump_o[current_pc][2] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[next_pc][2] (out)      0.08 r        infinity     infinity
+crash_dump_o[exception_pc][31] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][30] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][29] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][28] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][27] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][26] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][25] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][24] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][23] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][22] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][21] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][20] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][19] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][18] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][17] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][16] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][15] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][14] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][13] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][12] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][11] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][10] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][9] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][8] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][7] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][6] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][5] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][4] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][3] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][2] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[exception_pc][1] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[current_pc][30] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[current_pc][28] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[current_pc][26] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[current_pc][24] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[current_pc][22] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[current_pc][20] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[current_pc][18] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[current_pc][16] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[current_pc][14] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[current_pc][12] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[current_pc][10] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[current_pc][8] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[current_pc][6] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[current_pc][4] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[next_pc][22] (out)     0.08 r        infinity     infinity
+crash_dump_o[next_pc][26] (out)     0.08 r        infinity     infinity
+crash_dump_o[next_pc][18] (out)     0.08 r        infinity     infinity
+crash_dump_o[next_pc][10] (out)     0.08 r        infinity     infinity
+crash_dump_o[next_pc][14] (out)     0.08 r        infinity     infinity
+crash_dump_o[next_pc][6] (out)      0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][31] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][30] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][29] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][28] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][27] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][26] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][24] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][23] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][22] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][21] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][20] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][18] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][17] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][16] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][15] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][14] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][13] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][12] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][10] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][9] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][7] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][6] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][5] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][4] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][3] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][2] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][1] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][0] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][25] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][19] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][11] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[last_data_addr][8] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[current_pc][31] (out)
+                                    0.08 r        infinity     infinity
+crash_dump_o[current_pc][5] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[current_pc][29] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[current_pc][27] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[current_pc][25] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[current_pc][23] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[current_pc][21] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[current_pc][19] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[current_pc][17] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[current_pc][15] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[current_pc][13] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[current_pc][11] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[current_pc][7] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[current_pc][3] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[current_pc][9] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[next_pc][25] (out)     0.07 r        infinity     infinity
+crash_dump_o[next_pc][19] (out)     0.07 r        infinity     infinity
+crash_dump_o[next_pc][5] (out)      0.07 r        infinity     infinity
+crash_dump_o[next_pc][21] (out)     0.07 r        infinity     infinity
+crash_dump_o[next_pc][11] (out)     0.07 r        infinity     infinity
+crash_dump_o[next_pc][13] (out)     0.07 r        infinity     infinity
+crash_dump_o[next_pc][17] (out)     0.07 r        infinity     infinity
+crash_dump_o[next_pc][9] (out)      0.07 r        infinity     infinity
+crash_dump_o[next_pc][27] (out)     0.07 r        infinity     infinity
+crash_dump_o[next_pc][3] (out)      0.07 r        infinity     infinity
+crash_dump_o[next_pc][23] (out)     0.07 r        infinity     infinity
+crash_dump_o[next_pc][15] (out)     0.07 r        infinity     infinity
+crash_dump_o[next_pc][7] (out)      0.07 r        infinity     infinity
+crash_dump_o[next_pc][31] (out)     0.07 r        infinity     infinity
+crash_dump_o[exception_addr][31] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][30] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][29] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][28] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][27] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][26] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][25] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][24] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][23] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][22] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][21] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][20] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][19] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][18] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][17] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][16] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][15] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][13] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][12] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][11] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][8] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][7] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][6] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][5] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][3] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][2] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][1] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][0] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][14] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][10] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][9] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[exception_addr][4] (out)
+                                    0.07 r        infinity     infinity
+crash_dump_o[next_pc][30] (out)     0.07 r        infinity     infinity
+crash_dump_o[next_pc][24] (out)     0.07 f        infinity     infinity
+crash_dump_o[next_pc][12] (out)     0.07 f        infinity     infinity
+crash_dump_o[next_pc][8] (out)      0.07 f        infinity     infinity
+crash_dump_o[next_pc][4] (out)      0.07 f        infinity     infinity
+crash_dump_o[next_pc][28] (out)     0.07 f        infinity     infinity
+crash_dump_o[next_pc][16] (out)     0.07 f        infinity     infinity
+crash_dump_o[next_pc][20] (out)     0.07 f        infinity     infinity
+
+1

@@ -1,0 +1,65 @@
+ 
+****************************************
+Report : area
+Design : Trivium_PRNGs_NBITS1400_UNROLL64
+Version: W-2024.09-SP2
+Date   : Mon Sep 21 13:59:13 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: $NANGATE_DIR/NangateopenCellLibrary_fast.db)
+
+Number of ports:                         2900
+Number of nets:                         52854
+Number of cells:                        51258
+Number of combinational cells:          43467
+Number of sequential cells:              7769
+Number of macros/black boxes:               0
+Number of buf/inv:                        423
+Number of references:                      22
+
+Combinational area:              47671.188776
+Buf/Inv area:                      395.276001
+Noncombinational area:           35131.416726
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                 82802.605501
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ------------------------------ 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-   Black-
+                                  Total       Total    national    national    boxes   Design
+--------------------------------  ----------  -------  ----------  ----------  ------  ----------------------------------------------------
+Trivium_PRNGs_NBITS1400_UNROLL64  82802.6055    100.0      0.0000      0.0000  0.0000  Trivium_PRNGs_NBITS1400_UNROLL64
+gen[0].inst                        4086.8239      4.9   2345.8539   1740.9699  0.0000  Trivium_0053a6f94c9ff24598eb_0d74db42a91077de1234_64
+gen[10].inst                       3752.1959      4.5   2160.4519   1591.7439  0.0000  Trivium_0053a6f94c9ff24598e1_0d74db42a91077de123e_64
+gen[11].inst                       3752.4619      4.5   2160.7179   1591.7439  0.0000  Trivium_0053a6f94c9ff24598e0_0d74db42a91077de123f_64
+gen[12].inst                       3752.7279      4.5   2160.9839   1591.7439  0.0000  Trivium_0053a6f94c9ff24598e7_0d74db42a91077de1238_64
+gen[13].inst                       3752.7279      4.5   2160.9839   1591.7439  0.0000  Trivium_0053a6f94c9ff24598e6_0d74db42a91077de1239_64
+gen[14].inst                       3752.1959      4.5   2160.4519   1591.7439  0.0000  Trivium_0053a6f94c9ff24598e5_0d74db42a91077de123a_64
+gen[15].inst                       3751.9299      4.5   2160.1859   1591.7439  0.0000  Trivium_0053a6f94c9ff24598e4_0d74db42a91077de123b_64
+gen[16].inst                       3751.6639      4.5   2159.9199   1591.7439  0.0000  Trivium_0053a6f94c9ff24598fb_0d74db42a91077de1224_64
+gen[17].inst                       3752.1959      4.5   2160.4519   1591.7439  0.0000  Trivium_0053a6f94c9ff24598fa_0d74db42a91077de1225_64
+gen[18].inst                       3752.1959      4.5   2160.4519   1591.7439  0.0000  Trivium_0053a6f94c9ff24598f9_0d74db42a91077de1226_64
+gen[19].inst                       3751.9299      4.5   2160.1859   1591.7439  0.0000  Trivium_0053a6f94c9ff24598f8_0d74db42a91077de1227_64
+gen[1].inst                        3752.1959      4.5   2160.4519   1591.7439  0.0000  Trivium_0053a6f94c9ff24598ea_0d74db42a91077de1235_64
+gen[20].inst                       3751.9299      4.5   2160.1859   1591.7439  0.0000  Trivium_0053a6f94c9ff24598ff_0d74db42a91077de1220_64
+gen[21].inst                       3669.7359      4.4   2114.1679   1555.5679  0.0000  Trivium_0053a6f94c9ff24598fe_0d74db42a91077de1221_64
+gen[2].inst                        3752.4619      4.5   2160.7179   1591.7439  0.0000  Trivium_0053a6f94c9ff24598e9_0d74db42a91077de1236_64
+gen[3].inst                        3752.7279      4.5   2160.9839   1591.7439  0.0000  Trivium_0053a6f94c9ff24598e8_0d74db42a91077de1237_64
+gen[4].inst                        3752.7279      4.5   2160.9839   1591.7439  0.0000  Trivium_0053a6f94c9ff24598ef_0d74db42a91077de1230_64
+gen[5].inst                        3752.1959      4.5   2160.4519   1591.7439  0.0000  Trivium_0053a6f94c9ff24598ee_0d74db42a91077de1231_64
+gen[6].inst                        3752.4619      4.5   2160.7179   1591.7439  0.0000  Trivium_0053a6f94c9ff24598ed_0d74db42a91077de1232_64
+gen[7].inst                        3752.4619      4.5   2160.7179   1591.7439  0.0000  Trivium_0053a6f94c9ff24598ec_0d74db42a91077de1233_64
+gen[8].inst                        3752.4619      4.5   2160.7179   1591.7439  0.0000  Trivium_0053a6f94c9ff24598e3_0d74db42a91077de123c_64
+gen[9].inst                        3752.1959      4.5   2160.4519   1591.7439  0.0000  Trivium_0053a6f94c9ff24598e2_0d74db42a91077de123d_64
+--------------------------------  ----------  -------  ----------  ----------  ------  ----------------------------------------------------
+Total                                                  47671.1888  35131.4167  0.0000
+
+1

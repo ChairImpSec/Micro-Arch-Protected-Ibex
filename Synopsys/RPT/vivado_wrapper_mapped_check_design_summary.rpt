@@ -1,0 +1,33 @@
+ 
+****************************************
+check_design summary:
+Version:     W-2024.09-SP2
+Date:        Mon Dec 14 14:01:07 2026
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                  24183
+    Unconnected ports (LINT-28)                                 22748
+    Feedthrough (LINT-29)                                         941
+    Shorted outputs (LINT-31)                                     491
+    Constant outputs (LINT-52)                                      3
+
+Cells                                                           12116
+    Connected to power or ground (LINT-32)                        171
+    Nets connected to multiple pins on same cell (LINT-33)         83
+    Hier pins without driver and load (LINT-60)                 11862
+
+Designs                                                             2
+    Black box (LINT-55)                                             2
+--------------------------------------------------------------------------------
+
+Unique warning types (first occurrence):
+Warning: In design 'vivado_wrapper', port 'Fresh[1359]' is not connected to any nets. (LINT-28)
+Warning: In design 'prim_buf_Width32_0', input port 'in_i[31]' is connected directly to output port 'out_o[31]'. (LINT-29)
+Warning: In design 'vivado_wrapper', output port 'done' is connected directly to output port 'LED[8]'. (LINT-31)
+Warning: In design 'ibex_id_stage_0_0_0_0_0_0_0_0', a pin on submodule 'u_alu_a_imm' is connected to logic 1 or logic 0. (LINT-32)
+Warning: In design 'mem_prng', the same net is connected to more than one pin on submodule 'g_addr_gate'. (LINT-33)
+Warning: In design 'ibex_id_stage_0_0_0_0_0_0_0_0', output port 'exc_cause_o[irq_int]' is connected directly to 'logic 0'. (LINT-52)
+Information: Design 'custom_sram_ADDR_WIDTH32_DATA_WIDTH32_MEMSIZE1536' does not contain any cells or nets. (LINT-55)
+Warning: In design 'vivado_wrapper', input pin 'A1[31]' of hierarchical cell 'gen_read_mux[1].u_and' has no internal loads and is not connected to any nets. (LINT-60)

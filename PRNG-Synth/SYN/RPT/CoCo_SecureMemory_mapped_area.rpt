@@ -1,0 +1,43 @@
+ 
+****************************************
+Report : area
+Design : CoCo_SecureMemory_RV32E0_DataWidth32
+Version: W-2024.09-SP2
+Date   : Tue Sep 22 16:36:45 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: $NANGATE_DIR/NangateopenCellLibrary_fast.db)
+
+Number of ports:                          201
+Number of nets:                          7168
+Number of cells:                         6843
+Number of combinational cells:           5851
+Number of sequential cells:               992
+Number of macros/black boxes:               0
+Number of buf/inv:                        141
+Number of references:                      12
+
+Combinational area:               5059.851922
+Buf/Inv area:                      100.547998
+Noncombinational area:            5277.440170
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                 10337.292092
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area           Local cell area
+                                  -------------------  ---------------------------- 
+Hierarchical cell                 Absolute    Percent  Combi-     Noncombi-  Black-
+                                  Total       Total    national   national   boxes   Design
+--------------------------------  ----------  -------  ---------  ---------  ------  ---------
+CoCo_SecureMemory_RV32E0_DataWidth32 10337.2921   100.0 5059.8519 5277.4402  0.0000  CoCo_SecureMemory_RV32E0_DataWidth32
+--------------------------------  ----------  -------  ---------  ---------  ------  ---------
+Total                                                  5059.8519  5277.4402  0.0000
+
+1

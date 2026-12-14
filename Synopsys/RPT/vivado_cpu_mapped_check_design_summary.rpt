@@ -1,0 +1,29 @@
+ 
+****************************************
+check_design summary:
+Version:     W-2024.09-SP2
+Date:        Mon Dec 14 12:03:21 2026
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                  19704
+    Unconnected ports (LINT-28)                                 18288
+    Feedthrough (LINT-29)                                         693
+    Shorted outputs (LINT-31)                                     609
+    Constant outputs (LINT-52)                                    114
+
+Cells                                                           10410
+    Connected to power or ground (LINT-32)                        671
+    Nets connected to multiple pins on same cell (LINT-33)         84
+    Hier pins without driver and load (LINT-60)                  9655
+--------------------------------------------------------------------------------
+
+Unique warning types (first occurrence):
+Warning: In design 'vivado_cpu', port 'ram_busy_i' is not connected to any nets. (LINT-28)
+Warning: In design 'prim_buf_s00000020_0', input port 'in_i[31]' is connected directly to output port 'out_o[31]'. (LINT-29)
+Warning: In design 'vivado_cpu', output port 'instr_addr_o[1]' is connected directly to output port 'io_addr_o[0]'. (LINT-31)
+Warning: In design 'vivado_cpu', a pin on submodule 'u_bus' is connected to logic 1 or logic 0. (LINT-32)
+Warning: In design 'vivado_cpu', the same net is connected to more than one pin on submodule 'u_bus'. (LINT-33)
+Warning: In design 'vivado_cpu', output port 'instr_addr_o[1]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'vivado_cpu', input pin 'cfg_device_addr_base[0][20]' of hierarchical cell 'u_bus' has no internal loads and is not connected to any nets. (LINT-60)

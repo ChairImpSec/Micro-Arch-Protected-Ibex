@@ -1,0 +1,532 @@
+ 
+****************************************
+Report : cell
+Design : vivado_wrapper
+Version: W-2024.09-SP2
+Date   : Mon Dec 14 14:01:11 2026
+****************************************
+
+Attributes:
+    b - black box (unknown)
+    h - hierarchical
+    n - noncombinational
+    p - parameterized
+    r - removable
+    u - contains unmapped logic
+
+Cell                      Reference       Library             Area  Attributes
+--------------------------------------------------------------------------------
+U836                      INV_X8          NangateOpenCellLibrary 2.394000
+U837                      NAND2_X1        NangateOpenCellLibrary 0.798000
+U838                      BUF_X4          NangateOpenCellLibrary 1.862000
+U1614                     XOR2_X1         NangateOpenCellLibrary 1.596000
+U1615                     INV_X4          NangateOpenCellLibrary 1.330000
+U1616                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1617                     INV_X1          NangateOpenCellLibrary 0.532000
+U1618                     AND2_X1         NangateOpenCellLibrary 1.064000
+U1619                     AND2_X1         NangateOpenCellLibrary 1.064000
+U1620                     AND2_X1         NangateOpenCellLibrary 1.064000
+U1621                     AND2_X1         NangateOpenCellLibrary 1.064000
+U1622                     INV_X1          NangateOpenCellLibrary 0.532000
+U1623                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1624                     OR4_X1          NangateOpenCellLibrary 1.596000
+U1625                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1626                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1627                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1628                     INV_X1          NangateOpenCellLibrary 0.532000
+U1629                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1630                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1631                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1633                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1634                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1635                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1636                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1637                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1638                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1639                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1640                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1641                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1642                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1643                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1644                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1645                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1646                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1647                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1648                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1649                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1650                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1651                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1652                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1653                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1654                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1655                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1656                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1657                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1658                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1659                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1660                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1661                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1662                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1663                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1664                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1665                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1666                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1667                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1668                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1669                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1670                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1671                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1672                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1673                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1674                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1675                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1676                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1677                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1678                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1679                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1680                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1681                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1682                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1683                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1684                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1685                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1686                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1687                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1688                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1689                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1690                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1691                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1692                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1693                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1694                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1695                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1696                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1697                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1698                     NOR3_X1         NangateOpenCellLibrary 1.064000
+U1699                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1700                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1701                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1702                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1703                     AND4_X1         NangateOpenCellLibrary 1.596000
+U1704                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1705                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1706                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1707                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1708                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1709                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1710                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1711                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1712                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1713                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1714                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1715                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1716                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1717                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1718                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1719                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1720                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1721                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1722                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1723                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1724                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1725                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1726                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1727                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1728                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1729                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1730                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1731                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1732                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1733                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1734                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1735                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1736                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1737                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1738                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1739                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1740                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1741                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1742                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1743                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1744                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1745                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1746                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1747                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1748                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1749                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1750                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1751                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1752                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1753                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1754                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1755                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1756                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1757                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1758                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1759                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1760                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1761                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1762                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1763                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1764                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1765                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1766                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1767                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1768                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1769                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1770                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1771                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1772                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1773                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1774                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1775                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1776                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1777                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1778                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1779                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1780                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1781                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1782                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1783                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1784                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1785                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1786                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1787                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1788                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1789                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1790                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1791                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1792                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1793                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1794                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1795                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1796                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1797                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1798                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1799                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1800                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1801                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1802                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1803                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1804                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1805                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1806                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1807                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1808                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1809                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1810                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1811                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1812                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1813                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1814                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1815                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1816                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1817                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1818                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1819                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1820                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1821                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1822                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1823                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1824                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1825                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1826                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1827                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1828                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1829                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1830                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1831                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1832                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1833                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1834                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1835                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1836                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1837                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1838                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1839                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1840                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1841                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1842                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1843                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1844                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1845                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1846                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1847                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1848                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1849                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1850                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1851                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1852                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1853                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1854                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1855                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1856                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1857                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1858                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1859                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1860                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1861                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1862                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1863                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1864                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1865                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1866                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1867                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1868                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1869                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1870                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1871                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1872                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1873                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1874                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1875                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1876                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1877                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1878                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1879                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1880                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1881                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1882                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1883                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1884                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1885                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1886                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1887                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1888                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1889                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1890                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1891                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1892                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1893                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1894                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1895                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1896                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1897                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1898                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1899                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1900                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1901                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1902                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1903                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1904                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1905                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1906                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1907                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1908                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1909                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1910                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1911                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1912                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1913                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1914                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1915                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1916                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1917                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1918                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U1919                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1920                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1921                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1922                     OR2_X1          NangateOpenCellLibrary 1.064000
+U1923                     OR2_X1          NangateOpenCellLibrary 1.064000
+U1924                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U1925                     INV_X1          NangateOpenCellLibrary 0.532000
+U1926                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1927                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1928                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1929                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1930                     OR3_X1          NangateOpenCellLibrary 1.330000
+U1931                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1932                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1933                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1934                     INV_X1          NangateOpenCellLibrary 0.532000
+U1935                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1936                     INV_X1          NangateOpenCellLibrary 0.532000
+U1937                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1938                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1939                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1940                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1941                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1942                     INV_X1          NangateOpenCellLibrary 0.532000
+U1943                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1944                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1945                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1946                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1947                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1948                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1949                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1950                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1951                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U1952                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1953                     OR2_X1          NangateOpenCellLibrary 1.064000
+U1954                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1955                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1956                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1957                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1958                     OR2_X1          NangateOpenCellLibrary 1.064000
+U1959                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1960                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1961                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1962                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1963                     NOR3_X1         NangateOpenCellLibrary 1.064000
+U1964                     NOR3_X1         NangateOpenCellLibrary 1.064000
+U1965                     NOR3_X1         NangateOpenCellLibrary 1.064000
+U1966                     OR4_X1          NangateOpenCellLibrary 1.596000
+U1967                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1968                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1969                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1970                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1971                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1972                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1973                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1974                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1975                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1976                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1977                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1978                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1979                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1980                     INV_X1          NangateOpenCellLibrary 0.532000
+U1981                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1982                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1983                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1984                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1985                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1986                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1987                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1988                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1989                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1990                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1991                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1992                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1993                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1994                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1995                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1996                     NOR2_X1         NangateOpenCellLibrary 0.798000
+U1997                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1998                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U1999                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U2000                     OR4_X1          NangateOpenCellLibrary 1.596000
+U2001                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U2002                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U2003                     INV_X1          NangateOpenCellLibrary 0.532000
+U2004                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U2005                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U2006                     NAND4_X1        NangateOpenCellLibrary 1.330000
+U2007                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U2008                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U2009                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U2010                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U2011                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U2012                     NOR4_X1         NangateOpenCellLibrary 1.330000
+U2013                     INV_X1          NangateOpenCellLibrary 0.532000
+U2014                     NAND3_X1        NangateOpenCellLibrary 1.064000
+U2015                     INV_X1          NangateOpenCellLibrary 0.532000
+U2016                     NAND2_X1        NangateOpenCellLibrary 0.798000
+U2017                     INV_X1          NangateOpenCellLibrary 0.532000
+U2018                     NAND2_X1        NangateOpenCellLibrary 0.798000
+ctrl_mem_rst_q_reg        DFFR_X1         NangateOpenCellLibrary 5.320000 n
+dbg_data_req_reg          DFFR_X1         NangateOpenCellLibrary 5.320000 n
+dbg_data_resp_reg         DFFR_X1         NangateOpenCellLibrary 5.320000 n
+dbg_fetch_moved_reg       DFFR_X1         NangateOpenCellLibrary 5.320000 n
+dbg_io_req_reg            DFFR_X1         NangateOpenCellLibrary 5.320000 n
+dbg_ram_rd_reg            DFFR_X1         NangateOpenCellLibrary 5.320000 n
+dbg_ram_wr_reg            DFFR_X1         NangateOpenCellLibrary 5.320000 n
+dbg_rom_rd_reg            DFFR_X1         NangateOpenCellLibrary 5.320000 n
+flicker_cnt_reg[0]        DFFR_X1         NangateOpenCellLibrary 5.320000 n
+flicker_cnt_reg[1]        DFFR_X1         NangateOpenCellLibrary 5.320000 n
+flicker_cnt_reg[2]        DFFR_X1         NangateOpenCellLibrary 5.320000 n
+flicker_cnt_reg[3]        DFFR_X1         NangateOpenCellLibrary 5.320000 n
+flicker_cnt_reg[4]        DFFR_X1         NangateOpenCellLibrary 5.320000 n
+flicker_cnt_reg[5]        DFFR_X1         NangateOpenCellLibrary 5.320000 n
+flicker_cnt_reg[6]        DFFR_X1         NangateOpenCellLibrary 5.320000 n
+flicker_cnt_reg[7]        DFFR_X1         NangateOpenCellLibrary 5.320000 n
+flicker_cnt_reg[8]        DFFR_X1         NangateOpenCellLibrary 5.320000 n
+flicker_cnt_reg[9]        DFFR_X1         NangateOpenCellLibrary 5.320000 n
+flicker_cnt_reg[10]       DFFR_X1         NangateOpenCellLibrary 5.320000 n
+flicker_cnt_reg[11]       DFFR_X1         NangateOpenCellLibrary 5.320000 n
+flicker_cnt_reg[12]       DFFR_X1         NangateOpenCellLibrary 5.320000 n
+flicker_cnt_reg[13]       DFFR_X1         NangateOpenCellLibrary 5.320000 n
+flicker_cnt_reg[14]       DFFR_X1         NangateOpenCellLibrary 5.320000 n
+flicker_cnt_reg[15]       DFFR_X1         NangateOpenCellLibrary 5.320000 n
+flicker_cnt_reg[16]       DFFR_X1         NangateOpenCellLibrary 5.320000 n
+flicker_cnt_reg[17]       DFFR_X1         NangateOpenCellLibrary 5.320000 n
+flicker_cnt_reg[18]       DFFR_X1         NangateOpenCellLibrary 5.320000 n
+flicker_cnt_reg[19]       DFFR_X1         NangateOpenCellLibrary 5.320000 n
+g_enc_ram.u_ram           enc_memory_0050524e47_BRAM_1536 921.956019 b, h, n, p
+gen_c0_reg[0].u_c0_reg_word DFFE_cell_N32_0               206.948006 h, n, p
+gen_c0_reg[1].u_c0_reg_word DFFE_cell_N32_62              206.948006 h, n, p
+gen_c0_reg[2].u_c0_reg_word DFFE_cell_N32_61              207.746006 h, n, p
+gen_c0_reg[3].u_c0_reg_word DFFE_cell_N32_60              207.746006 h, n, p
+gen_c1_reg[0].u_c1_reg_word DFFE_cell_N32_59              207.746006 h, n, p
+gen_c1_reg[1].u_c1_reg_word DFFE_cell_N32_58              207.746006 h, n, p
+gen_c1_reg[2].u_c1_reg_word DFFE_cell_N32_57              208.012006 h, n, p
+gen_c1_reg[3].u_c1_reg_word DFFE_cell_N32_56              208.012006 h, n, p
+gen_read_mux[1].u_and     AND_gate_N32_221                34.048000 h, p
+gen_read_mux[2].u_and     AND_gate_N32_220                34.048000 h, p
+gen_read_mux[3].u_and     AND_gate_N32_219                34.048000 h, p
+gen_read_mux[4].u_and     AND_gate_N32_218                34.048000 h, p
+gen_read_mux[5].u_and     AND_gate_N32_217                34.048000 h, p
+gen_read_mux[6].u_and     AND_gate_N32_216                34.048000 h, p
+gen_read_mux[7].u_and     AND_gate_N32_215                34.048000 h, p
+gen_read_mux[8].u_and     AND_gate_N32_214                34.048000 h, p
+gen_read_mux[9].u_and     AND_gate_N32_213                34.048000 h, p
+gen_read_mux[10].u_and    AND_gate_N32_212                34.048000 h, p
+gen_read_mux[11].u_and    AND_gate_N32_211                34.048000 h, p
+gen_read_mux[12].u_and    AND_gate_N32_210                34.048000 h, p
+gen_read_mux[13].u_and    AND_gate_N32_209                34.048000 h, p
+gen_read_mux[14].u_and    AND_gate_N32_208                34.048000 h, p
+gen_read_mux[15].u_and    AND_gate_N32_207                34.048000 h, p
+gen_read_mux[16].u_and    AND_gate_N32_206                34.048000 h, p
+gen_read_mux[17].u_and    AND_gate_N32_205                34.048000 h, p
+gen_read_mux[18].u_and    AND_gate_N32_204                34.048000 h, p
+gen_read_mux[19].u_and    AND_gate_N32_203                34.048000 h, p
+gen_read_mux[20].u_and    AND_gate_N32_202                34.048000 h, p
+gen_read_mux[21].u_and    AND_gate_N32_201                34.048000 h, p
+gen_read_mux[22].u_and    AND_gate_N32_200                34.048000 h, p
+gen_read_mux[23].u_and    AND_gate_N32_199                34.048000 h, p
+gen_read_mux[24].u_and    AND_gate_N32_198                34.048000 h, p
+gen_read_mux[25].u_and    AND_gate_N32_197                34.048000 h, p
+gen_read_mux[26].u_and    AND_gate_N32_196                1.064000  h, p
+gen_read_mux[27].u_and    AND_gate_N32_195                1.064000  h, p
+io_rvalid_reg             DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[1]  DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[2]  DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[3]  DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[4]  DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[5]  DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[6]  DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[7]  DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[8]  DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[9]  DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[10] DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[11] DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[12] DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[13] DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[14] DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[15] DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[16] DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[17] DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[18] DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[19] DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[20] DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[21] DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[22] DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[23] DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[24] DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[25] DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[26] DFFR_X1         NangateOpenCellLibrary 5.320000 n
+select_read_value_reg[27] DFFR_X1         NangateOpenCellLibrary 5.320000 n
+start_reg                 DFFS_X1         NangateOpenCellLibrary 5.320000 n
+state_q_reg[0]            DFFR_X1         NangateOpenCellLibrary 5.320000 n
+state_q_reg[1]            DFFR_X1         NangateOpenCellLibrary 5.320000 n
+u_cpu                     vivado_cpu                      31503.976441 h, n
+u_done_reg                DFFE_cell_N1_0                  9.044000  h, n, p
+u_fresh_reg               DFFR_cell_N32                   171.038005 h, n, p
+u_input_regs              DFFE_cell_N512                  3291.750093 h, n, p
+u_instr_rdata_buf         prim_buf_Width32_0              0.000000  h, p
+u_ram_rdata_buf           prim_buf_Width32_5              0.000000  h, p
+u_rom                     memory_MEM_STYLEBRAM_DEPTH8192_CLEAR_ON_RESET0_205242 10.640000 b, h, n, p
+u_rom_rdata_buf           prim_buf_Width32_6              0.000000  h, p
+u_start_reg               DFFE_cell_N1_5                  9.044000  h, n, p
+--------------------------------------------------------------------------------
+Total 511 cells                                           39214.252634
+1

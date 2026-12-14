@@ -1,0 +1,50 @@
+# Synopsys Design Compiler setup for the micro-architecturally protected Ibex.
+#
+# The Nangate 45 nm library is *not* redistributed with the artifact (size and
+# license). Point NANGATE_DIR at a directory that contains
+#   NangateopenCellLibrary_fast.db
+#   NangateopenCellLibrary_typical.db   (optional but recommended)
+#   NangateopenCellLibrary_slow.db      (optional but recommended)
+#
+# Examples:
+#   export NANGATE_DIR=/opt/nangate45
+# or edit the default below.
+
+set company  "EmSec"
+set designer [expr {[info exists ::env(USER)] ? $::env(USER) : "user"}]
+set synthetic_library [list standard.sldb dw_foundation.sldb]
+
+if {[info exists ::env(NANGATE_DIR)] && $::env(NANGATE_DIR) ne ""} {
+    set std_cell_path $::env(NANGATE_DIR)
+} elseif {[file exists ./lib/nangate_45nm/NangateopenCellLibrary_fast.db]} {
+    # Library bundled with the artifact (fast corner only, see lib/README.md).
+    set std_cell_path ./lib/nangate_45nm
+} else {
+    # Fallback used on the authors' machines; edit for your installation.
+    set std_cell_path "/opt/nangate45"
+}
+
+set std_cell_lib "NANG45"
+set _nangate_libs {}
+foreach _corner {fast typical slow} {
+    set _f "$std_cell_path/NangateopenCellLibrary_${_corner}.db"
+    if {[file exists $_f]} { lappend _nangate_libs $_f }
+}
+if {[llength $_nangate_libs] == 0} {
+    error "No Nangate 45 nm .db found under '$std_cell_path'. Set NANGATE_DIR."
+}
+puts "Using Nangate 45 nm libraries: $_nangate_libs"
+set target_library $_nangate_libs
+set link_library [concat [list "*"] $target_library $synthetic_library]
+set search_path [concat $search_path $std_cell_path]
+
+# Keep all tool-generated data inside the (writable) project directory.
+set_app_var alib_library_analysis_path ./WORK
+define_design_lib WORK -path ./WORK
+set sh_enable_page_mode false
+
+# Netlist output rules
+set verilogout_no_tri "true"
+set verilogout_single_bit "false"
+set verilogout_higher_designs_first "false"
+set verilogout_show_unconnected_pins "true"

@@ -1,0 +1,43 @@
+ 
+****************************************
+Report : area
+Design : ram_1p_secure_a3_b4
+Version: W-2024.09-SP2
+Date   : Fri Oct  9 17:14:23 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: $NANGATE_DIR/NangateopenCellLibrary_fast.db)
+
+Number of ports:                          106
+Number of nets:                         19149
+Number of cells:                        16022
+Number of combinational cells:          11359
+Number of sequential cells:              4663
+Number of macros/black boxes:               0
+Number of buf/inv:                        258
+Number of references:                      17
+
+Combinational area:              14103.319875
+Buf/Inv area:                      236.207996
+Noncombinational area:           21123.591251
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                 35226.911125
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ------------------------------ 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-   Black-
+                                  Total       Total    national    national    boxes   Design
+--------------------------------  ----------  -------  ----------  ----------  ------  ---------
+ram_1p_secure_a3_b4               35226.9111    100.0  14103.3199  21123.5913  0.0000  ram_1p_secure_a3_b4
+--------------------------------  ----------  -------  ----------  ----------  ------  ---------
+Total                                                  14103.3199  21123.5913  0.0000
+
+1

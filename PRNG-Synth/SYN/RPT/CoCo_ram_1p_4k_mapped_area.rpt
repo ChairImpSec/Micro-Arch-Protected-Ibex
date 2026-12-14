@@ -1,0 +1,43 @@
+ 
+****************************************
+Report : area
+Design : ram_1p_Depth128
+Version: W-2024.09-SP2
+Date   : Fri Oct  9 17:11:33 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: $NANGATE_DIR/NangateopenCellLibrary_fast.db)
+
+Number of ports:                          105
+Number of nets:                         14606
+Number of cells:                        14559
+Number of combinational cells:          10430
+Number of sequential cells:              4129
+Number of macros/black boxes:               0
+Number of buf/inv:                        106
+Number of references:                      17
+
+Combinational area:              13505.617900
+Buf/Inv area:                      147.895999
+Noncombinational area:           18672.135323
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                 32177.753224
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ------------------------------ 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-   Black-
+                                  Total       Total    national    national    boxes   Design
+--------------------------------  ----------  -------  ----------  ----------  ------  ---------
+ram_1p_Depth128                   32177.7532    100.0  13505.6179  18672.1353  0.0000  ram_1p_Depth128
+--------------------------------  ----------  -------  ----------  ----------  ------  ---------
+Total                                                  13505.6179  18672.1353  0.0000
+
+1

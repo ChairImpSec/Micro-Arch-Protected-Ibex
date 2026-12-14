@@ -1,0 +1,11 @@
+PROLEAD sanity check (public fork hw_sw_co_design, commit ad81e6c)
+config: Prolead/config_sanity.json (AES config, 64 simulations, paper cycle window/probes)
+library: Prolead/default_library.json
+netlist: Synopsys/GATE/vivado_wrapper_mapped.v
+
+| #Standard Probes | #Extended Probes | #Probing Sets | Minimum #Probes per Set | Maximum #Probes per Set | Average #Probes per Set |
+|               12 |           131452 |            12 |                    1251 |                   18683 |             9967.000000 |
+|      Elapsed Time |      Required Ram |  Processed Simulations |                                     Probing Set with highest Information Leakage |  -log10(p) |  Status |
+|        79.337109s |      142.973608GB |             64 / 16216 |[\u_cpu.u_top.u_ibex_core.wb_stage_i.precharge_phase.d_and_toggle_bar[1](6650.5)] |   0.750724 |    OKAY |
+
+Max RSS: ~1.2 GB; elapsed: 80.5 s

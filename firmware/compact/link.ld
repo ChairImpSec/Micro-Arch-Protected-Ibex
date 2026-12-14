@@ -8,11 +8,11 @@ OUTPUT_ARCH(riscv)
 
 MEMORY
 {
-    instr (rx)      : ORIGIN = 0x00100000, LENGTH = 0x1000   /* 4 kB */
-    rom   (r)       : ORIGIN = 0x00110000, LENGTH = 0x1000   /* 4 kB */
-    ram   (rwx)     : ORIGIN = 0x00120000, LENGTH = 0x1000   /* 4 kB */
-    memcrypt        : ORIGIN = 0x00140000, LENGTH = 0x400    /* 1 kB */
-    prolead         : ORIGIN = 0x00150000, LENGTH = 0x400    /* 1 kB */
+    instr (rx)      : ORIGIN = 0x00100000, LENGTH = 0x4000   /* 16 kB */
+    rom   (r)       : ORIGIN = 0x00110000, LENGTH = 0x4000   /* 16 kB */
+    ram   (rwx)     : ORIGIN = 0x00120000, LENGTH = 0x1800   /*  6 kB */
+    memcrypt        : ORIGIN = 0x00140000, LENGTH = 0x400    /*  1 kB */
+    prolead         : ORIGIN = 0x00150000, LENGTH = 0x400    /*  1 kB */
 }
 
 /* Stack information variables */

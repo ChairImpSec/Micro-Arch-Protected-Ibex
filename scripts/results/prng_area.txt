@@ -1,0 +1,16 @@
+Trivium_PRNGs (NBITS=1400, UNROLL=64)
+  total cell area : 82,802.61 um^2
+  NAND2_X1        : 0.798 um^2
+  area            : 103,763 GE
+  per output bit  : 74.1 GE/bit
+  per 32-bit word : 2,372 GE
+
+The paper quotes ~3500 GE for the PRNG of the first-order implementation.
+The Trivium construction follows:
+  G. Cassiers, L. Masure, C. Momin, T. Moos, A. Moradi, F.-X. Standaert,
+  'Randomness Generation for Secure Hardware Masking - Unrolled Trivium
+  to the Rescue', IACR Communications in Cryptology, 1(2):4, 2024.
+  https://eprint.iacr.org/2023/1134
+
+The 3500 GE figure is for the smaller first-order configuration; re-run
+the flow with the matching NBITS/UNROLL to reproduce it.

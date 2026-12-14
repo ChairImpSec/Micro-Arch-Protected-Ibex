@@ -1,0 +1,84 @@
+ 
+****************************************
+Report : area
+Design : ibex_top
+Version: W-2024.09-SP2
+Date   : Sun Apr 12 17:18:43 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: $NANGATE_DIR/NangateopenCellLibrary_fast.db)
+
+Number of ports:                         8107
+Number of nets:                         23226
+Number of cells:                        18169
+Number of combinational cells:          15967
+Number of sequential cells:              2160
+Number of macros/black boxes:               0
+Number of buf/inv:                        914
+Number of references:                      10
+
+Combinational area:              15547.699786
+Buf/Inv area:                      611.001994
+Noncombinational area:           11258.450273
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                 26806.150059
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ------------------------------ 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-   Black-
+                                  Total       Total    national    national    boxes   Design
+--------------------------------  ----------  -------  ----------  ----------  ------  -------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ibex_top                          26806.1501    100.0      2.9260      5.3200  0.0000  ibex_top
+core_clock_gate_i                     4.7880      0.0      2.1280      2.6600  0.0000  prim_clock_gating
+gen_regfile_ff.register_file_i    13135.3461     49.0   6665.4279   6469.9182  0.0000  ibex_register_file_ff_0_00000020_0_0_147242
+u_fetch_enable_buf                    0.0000      0.0      0.0000      0.0000  0.0000  prim_buf_Width4
+u_ibex_core                       13657.7700     51.0     18.0880      0.0000  0.0000  ibex_core_0_00000000_00000004_00000000_00000028_0_0_0_0_0_0_0_00000020_00000016_00000040_0_0_00000001_0_ac533bf4_0_0_0_00000020_0_00000020_1a110800_1a110808_559255
+u_ibex_core/cs_registers_i         6206.0461     23.2   1603.4480     21.2800  0.0000  ibex_cs_registers_0_00000001_0_0_0_0_00000000_00000028_0_00000000_00000004_0_0_0
+u_ibex_core/cs_registers_i/mcycle_counter_i   747.7260     2.8   407.2460   340.4800 0.0000 ibex_counter_CounterWidth64
+u_ibex_core/cs_registers_i/minstret_counter_i   747.7260     2.8   407.2460   340.4800 0.0000 ibex_counter_CounterWidth64_ProvideValUpd1
+u_ibex_core/cs_registers_i/u_cpuctrlsts_part_csr    14.3640     0.1     3.7240    10.6400 0.0000 ibex_csr_8_0_0
+u_ibex_core/cs_registers_i/u_dcsr_csr    64.6380     0.2    16.7580    47.8800 0.0000  ibex_csr_32_0_940242
+u_ibex_core/cs_registers_i/u_depc_csr   225.8340     0.8    60.9140   164.9200 0.0000  ibex_csr_32_0_0_4
+u_ibex_core/cs_registers_i/u_dscratch0_csr   232.2180     0.9    61.9780   170.2400 0.0000 ibex_csr_32_0_0_3
+u_ibex_core/cs_registers_i/u_dscratch1_csr   233.0160     0.9    62.7760   170.2400 0.0000 ibex_csr_32_0_0_2
+u_ibex_core/cs_registers_i/u_lsmseed0_csr   233.0160     0.9    62.7760   170.2400 0.0000 ibex_csr_32_0_0_0
+u_ibex_core/cs_registers_i/u_lsmseed1_csr   232.2180     0.9    61.9780   170.2400 0.0000 ibex_csr_32_0_0_10
+u_ibex_core/cs_registers_i/u_lsmseed2_csr   231.4200     0.9    61.1800   170.2400 0.0000 ibex_csr_32_0_0_9
+u_ibex_core/cs_registers_i/u_lsmseed3_csr   233.0160     0.9    62.7760   170.2400 0.0000 ibex_csr_32_0_0_8
+u_ibex_core/cs_registers_i/u_mcause_csr    50.2740     0.2    13.0340    37.2400 0.0000 ibex_csr_7_0_0_0
+u_ibex_core/cs_registers_i/u_mepc_csr   225.8340     0.8    60.9140   164.9200 0.0000  ibex_csr_32_0_0_7
+u_ibex_core/cs_registers_i/u_mie_csr   130.0740     0.5    34.3140    95.7600  0.0000  ibex_csr_18_0_0
+u_ibex_core/cs_registers_i/u_mscratch_csr   232.2180     0.9    61.9780   170.2400 0.0000 ibex_csr_32_0_0_6
+u_ibex_core/cs_registers_i/u_mstack_cause_csr    50.2740     0.2    13.0340    37.2400 0.0000 ibex_csr_7_0_0_1
+u_ibex_core/cs_registers_i/u_mstack_csr    21.5460     0.1     5.5860    15.9600 0.0000 ibex_csr_3_0_155242
+u_ibex_core/cs_registers_i/u_mstack_epc_csr   225.0360     0.8    60.1160   164.9200 0.0000 ibex_csr_32_0_0_1
+u_ibex_core/cs_registers_i/u_mstatus_csr    43.0920     0.2    11.1720    31.9200 0.0000 ibex_csr_6_0_344242
+u_ibex_core/cs_registers_i/u_mtval_csr   233.0160     0.9    62.7760   170.2400 0.0000 ibex_csr_32_0_0_5
+u_ibex_core/cs_registers_i/u_mtvec_csr   174.7620     0.7    47.0820   127.6800 0.0000 ibex_csr_32_0_00000001
+u_ibex_core/ex_block_i             1109.2200      4.1      0.0000      0.0000  0.0000  ibex_ex_block_0_0_0
+u_ibex_core/ex_block_i/alu_i       1109.2200      4.1   1109.2200      0.0000  0.0000  ibex_alu_RV32B0
+u_ibex_core/id_stage_i             1077.0340      4.0    373.7300     15.9600  0.0000  ibex_id_stage_0_0_0_0_0_0_0_0
+u_ibex_core/id_stage_i/controller_i   473.7460     1.8   393.9460     79.8000  0.0000  ibex_controller_0_0_0
+u_ibex_core/id_stage_i/decoder_i    213.5980      0.8    213.5980      0.0000  0.0000  ibex_decoder_0_0_0_0
+u_ibex_core/if_stage_i             3021.2279     11.3    401.3940    457.5200  0.0000  ibex_if_stage_1a110800_1a110808_0_0_0_00000020_00000016_00000040_0_0_ac533bf4_0_0_00000020_559255
+u_ibex_core/if_stage_i/compressed_decoder_i   227.1640     0.8   227.1640     0.0000 0.0000 ibex_compressed_decoder
+u_ibex_core/if_stage_i/gen_prefetch_buffer.prefetch_buffer_i  1935.1500     7.2   329.3080   303.7720 0.0000 ibex_prefetch_buffer_0
+u_ibex_core/if_stage_i/gen_prefetch_buffer.prefetch_buffer_i/fifo_i  1302.0700     4.9   698.2500   603.8200 0.0000 ibex_fetch_fifo_00000002_0
+u_ibex_core/load_store_unit_i      2146.3540      8.0    745.3320    356.4400  0.0000  ibex_load_store_unit_0_00000020
+u_ibex_core/load_store_unit_i/ibex_lsm_generator_i  1044.5820     3.9     0.0000     0.0000 0.0000 ibex_lsm_generator
+u_ibex_core/load_store_unit_i/ibex_lsm_generator_i/keccak_f100_2rounds_i  1044.5820     3.9  1044.5820     0.0000 0.0000 keccak_f100_2rounds
+u_ibex_core/wb_stage_i               79.8000      0.3     79.8000      0.0000  0.0000  ibex_wb_stage_0_0_0
+u_rf_rdata_a_ecc_buf                  0.0000      0.0      0.0000      0.0000  0.0000  prim_buf_s00000020_0
+u_rf_rdata_b_ecc_buf                  0.0000      0.0      0.0000      0.0000  0.0000  prim_buf_s00000020_1
+--------------------------------  ----------  -------  ----------  ----------  ------  -------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Total                                                  15547.6998  11258.4503  0.0000
+
+1

@@ -40,8 +40,11 @@ module vivado_wrapper (
 );
 
 //    Memory Depths
-    parameter int ROM_DEPTH  = 8192;   // instr (0x10) + rom (0x11), decode {addr[16],addr[13:2]}
-    parameter int RAM_DEPTH  = 1536;   // 8 KB, matches linker ram region (0x120000, LENGTH 0x2000)
+//    ROM: instr (0x10xxxx, 16 kB) + rodata (0x11xxxx, 16 kB) = 8192 32-bit words.
+//         The word index is {addr[16], addr[13:2]}, so 8192 is the full reachable depth.
+    parameter int ROM_DEPTH  = 8192;
+//    RAM: 6 kB, matches the linker ram region (0x120000, LENGTH 0x1800) = 1536 words.
+    parameter int RAM_DEPTH  = 1536;
 //    RAM implementation style: "BRAM" | "LUT" | "FF"
     parameter     RAM_IMPL  = "PRNG";
 
@@ -140,6 +143,7 @@ module vivado_wrapper (
   logic        done_d, start_d;
   logic        c0_en_dummy, c1_en_dummy, done_en, start_en;
 
+  logic framework_io_en;
   assign framework_io_en = (state_q == ST_PREPARE);
 
   DFFE_cell #(.N(128 * 4)) u_input_regs (
@@ -413,12 +417,15 @@ module vivado_wrapper (
   //   "PRNG" -> enc_memory (mem_prng d+1 shared memory)
   // Data uses port B; port A is unused. Cleared whenever ram_rst_n is low.
   generate
-    if (RAM_IMPL == "ENC" || RAM_IMPL == "PRNG" || (1'b1 == 1'b1)) begin : g_enc_ram
+    // RAM_IMPL = "PRNG" selects the basic (d+1-shared) memory adapter,
+    // "ENC" the memory-optimized (block-cipher) adapter, and BRAM/LUT/FF the
+    // plain, unprotected memory.
+    if (RAM_IMPL == "ENC" || RAM_IMPL == "PRNG") begin : g_enc_ram
       // Encrypted RAM. The engine needs the full byte address as its tweak, so
       // the untruncated ram_addr is passed on port B.
       localparam ENC_ENGINE = (RAM_IMPL == "PRNG") ? "PRNG" : "CRYPT";
       enc_memory #(
-        .ENGINE("PRNG"),
+        .ENGINE(ENC_ENGINE),
         .MEM_STYLE("BRAM"),
         .DEPTH(RAM_DEPTH)
       ) u_ram (

@@ -1,0 +1,100 @@
+ 
+****************************************
+Report : FSM
+Design : vivado_cpu
+Version: W-2024.09-SP2
+Date   : Mon Dec 14 12:03:28 2026
+****************************************
+
+Design : ibex_id_stage_0_0_0_0_0_0_0_0
+Filename : <build>/src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_id_stage.sv
+Clock             : u_top/u_ibex_core/id_stage_i/clk_i  
+Asynchronous Reset: u_top/u_ibex_core/id_stage_i/rst_ni  
+
+
+Current Encoding (length/style)     : 1 / binary
+State Vector: { id_fsm_q_reg }
+
+
+FSM_COMPLETE : FALSE
+Re-Encoding style     : NONE
+
+
+State Encodings and Order: 
+
+FIRST_CYCLE : 0
+MULTI_CYCLE : 1
+Default Next State : FIRST_CYCLE
+
+Design : ibex_cs_registers_0_00000001_0_0_0_0_00000000_00000028_0_00000000_00000004_0_0_0_0_00000000_00000000_197242
+Filename : <build>/src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_cs_registers.sv
+Clock             : u_top/u_ibex_core/cs_registers_i/clk_i  
+Asynchronous Reset: u_top/u_ibex_core/cs_registers_i/rst_ni  
+
+
+Current Encoding (length/style)     : 2 / binary
+State Vector: { priv_lvl_q_reg[1] priv_lvl_q_reg[0] }
+
+
+FSM_COMPLETE : FALSE
+Re-Encoding style     : NONE
+
+
+State Encodings and Order:                (Original Encoding) :
+
+PRIV_LVL_M : 11                             ()
+PRIV_LVL_H : 10                             ()
+PRIV_LVL_S : 01                             ()
+PRIV_LVL_U : 00                             ()
+
+
+Design : ibex_compressed_decoder_3_0
+Filename : <build>/src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_compressed_decoder.sv
+Clock             : u_top/u_ibex_core/if_stage_i/compressed_decoder_i/clk_i  
+Asynchronous Reset: u_top/u_ibex_core/if_stage_i/compressed_decoder_i/rst_ni  
+
+
+Current Encoding (length/style)     : 3 / binary
+State Vector: { cm_state_q_reg[2] cm_state_q_reg[1] cm_state_q_reg[0] }
+
+
+FSM_COMPLETE : FALSE
+Re-Encoding style     : NONE
+
+
+State Encodings and Order: 
+
+CmIdle     : 000
+CmPushStoreReg : 001
+CmPushDecrSp : 010
+CmPopLoadReg : 011
+CmPopIncrSp : 100
+CmPopZeroA0 : 101
+CmPopRetRa : 110
+CmMvSecondReg : 111
+
+
+Design : ibex_controller_0_0_0
+Filename : <build>/src/lowrisc_ibex_ibex_core_0.1/rtl/ibex_controller.sv
+Clock             : u_top/u_ibex_core/id_stage_i/controller_i/clk_i  
+Asynchronous Reset: u_top/u_ibex_core/id_stage_i/controller_i/rst_ni  
+
+
+Current Encoding (length/style)     : 3 / binary
+State Vector: { debug_cause_q_reg[2] debug_cause_q_reg[1] debug_cause_q_reg[0] }
+
+
+FSM_COMPLETE : FALSE
+Re-Encoding style     : NONE
+
+
+State Encodings and Order: 
+
+DBG_CAUSE_NONE : 000
+DBG_CAUSE_EBREAK : 001
+DBG_CAUSE_TRIGGER : 010
+DBG_CAUSE_HALTREQ : 011
+DBG_CAUSE_STEP : 100
+
+
+1

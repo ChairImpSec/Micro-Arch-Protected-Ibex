@@ -1,0 +1,11 @@
+Ours (vivado_wrapper, 3.50 ns target)
+  clock period      : 3.50 ns
+  worst slack (WNS) : -0.11 ns
+  target frequency  : 285.7 MHz   (paper: 285 MHz)
+  achieved (WNS)    : 277.0 MHz
+
+Baseline Ibex (2.50 ns target)
+  clock period      : 2.50 ns
+  worst slack (WNS) : +0.00 ns
+  target frequency  : 400.0 MHz   (paper: 400 MHz)
+  achieved (WNS)    : 400.0 MHz

@@ -1,0 +1,6 @@
+CoCo RAM batch synthesis summary - Wed Oct 14 08:55:36 2026 (rebuilt from SYN/RPT, run on build machine 2026-10-13)
+design,top_label,bits,total_area_um2,nand2_area_um2,um2_per_bit,total_ge,ge_per_bit
+ram1p_32k,CoCo_ram_1p_32k,32768,255121.657868,0.798,7.7857,319701.3256,9.7565
+coco_ram_32k,CoCo_ram_1p_secure_32k,32768,307539.882257,0.798,9.3854,385388.3236,11.7611
+ram1p_64k,CoCo_ram_1p_64k,65536,510110.315755,0.798,7.7837,639235.9847,9.7540
+coco_ram_64k,CoCo_ram_1p_secure_64k,65536,612616.338568,0.798,9.3478,767689.6473,11.7140

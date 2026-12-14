@@ -1,0 +1,6 @@
+Memory batch synthesis summary (rebuilt manually) - Wed Sep 23 08:57:52 CEST 2026
+design,top_label,bits,total_area_um2,nand2_area_um2,total_ge,ge_per_bit
+coco_mem,CoCo_SecureMemory,1024,10337.292092,0.798000,12954.0001,12.6504
+ff_mem_1k,FF_Memory_Generic_1k,1024,9249.883800,0.798000,11591.3331,11.3197
+ff_mem_4k,FF_Memory_Generic_4k,4096,37025.869209,0.798000,46398.3323,11.3277
+ff_mem_16k,FF_Memory_Generic_16k,16384,148166.518815,0.798000,185672.3293,11.3325

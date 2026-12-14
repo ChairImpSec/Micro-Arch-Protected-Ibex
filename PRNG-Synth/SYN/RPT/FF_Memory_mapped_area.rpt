@@ -1,0 +1,43 @@
+ 
+****************************************
+Report : area
+Design : FF_Memory_RV32E0_DataWidth32
+Version: W-2024.09-SP2
+Date   : Mon Sep 21 14:34:50 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: $NANGATE_DIR/NangateopenCellLibrary_fast.db)
+
+Number of ports:                          115
+Number of nets:                          4970
+Number of cells:                         4920
+Number of combinational cells:           3928
+Number of sequential cells:               992
+Number of macros/black boxes:               0
+Number of buf/inv:                        113
+Number of references:                      13
+
+Combinational area:               4523.063966
+Buf/Inv area:                       93.631999
+Noncombinational area:            5277.440170
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                  9800.504136
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  ---------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-     Noncombi-  Black-
+                                  Total      Total    national   national   boxes   Design
+--------------------------------  ---------  -------  ---------  ---------  ------  ---------
+FF_Memory_RV32E0_DataWidth32      9800.5041    100.0  4523.0640  5277.4402  0.0000  FF_Memory_RV32E0_DataWidth32
+--------------------------------  ---------  -------  ---------  ---------  ------  ---------
+Total                                                 4523.0640  5277.4402  0.0000
+
+1

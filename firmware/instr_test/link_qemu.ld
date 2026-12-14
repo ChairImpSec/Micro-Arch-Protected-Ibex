@@ -6,8 +6,6 @@ MEMORY
 {
     ram         : ORIGIN = 0x80000000, LENGTH = 0x30000 /* 192 kB */
     stack       : ORIGIN = 0x80030000, LENGTH = 0x8000  /* 32 kB */
-    memcrypt    : ORIGIN = 0x00140000, LENGTH = 0x400   /* 1 kB */
-    prolead     : ORIGIN = 0x00150000, LENGTH = 0x400   /* 1 kB */
 }
 
 /* Stack information variables */
@@ -41,12 +39,29 @@ SECTIONS
         *(.rodata.*)
     } > ram
 
+    _data_load = LOADADDR(.data);
     .data : {
         . = ALIGN(4);
+        _data_start = .;
         *(.sdata)
         *(.sdata.*)
         *(.data);
         *(.data.*)
+        _data_end = .;
+    } > ram
+
+    /* Hardware MMIO regions have no meaning under QEMU: keep the objects in RAM
+       (QEMU_MODE firmware never dereferences them). */
+    .memcrypt :
+    {
+        . = ALIGN(4);
+        *(.memcrypt)
+    } > ram
+
+    .prolead :
+    {
+        . = ALIGN(4);
+        *(.prolead)
     } > ram
 
     .bss :
@@ -60,12 +75,6 @@ SECTIONS
         *(COMMON)
         _bss_end = .;
     } > ram
-
-    .test_output :
-    {
-        . = ALIGN(4);
-        *(.test_output)
-    } > test_result_mem
 
     /* ensure there is enough room for stack */
     .stack (NOLOAD): {

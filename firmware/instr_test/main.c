@@ -419,9 +419,12 @@ void main() {
     print("RV32M tests done.\r\n");
 #endif
 
-    // Write final result to the designated memory location
+    // Write final result to the designated memory location (hardware only;
+    // the PROLEAD MMIO region does not exist under QEMU).
+#ifndef QEMU_MODE
     prolead_regs.ciphertext_s0 = signature;
     prolead_regs.done = 1;
+#endif
 
 #ifdef QEMU_MODE
     print("Final Golden Signature: 0x");

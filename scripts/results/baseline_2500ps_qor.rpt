@@ -1,0 +1,85 @@
+Information: Updating design information... (UID-85)
+Warning: Design 'ibex_core' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : qor
+Design : ibex_core
+Version: W-2024.09-SP2
+Date   : Mon Dec 14 13:32:37 2026
+****************************************
+
+
+  Timing Path Group 'clk_i'
+  -----------------------------------
+  Levels of Logic:              60.00
+  Critical Path Length:          2.48
+  Critical Path Slack:           0.00
+  Critical Path Clk Period:      2.50
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:         15
+  Hierarchical Port Count:       4210
+  Leaf Cell Count:              13530
+  Buf/Inv Cell Count:             737
+  Buf Cell Count:                 208
+  Inv Cell Count:                 529
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:     11732
+  Sequential Cell Count:         1798
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:    11966.275885
+  Noncombinational Area:  9343.250213
+  Buf/Inv Area:            473.213998
+  Total Buffer Area:           179.28
+  Total Inverter Area:         293.93
+  Macro/Black Box Area:      0.000000
+  Net Area:                  0.000000
+  -----------------------------------
+  Cell Area:             21309.526098
+  Design Area:           21309.526098
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:         15110
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: build-host
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    0.15
+  Logic Optimization:                 10.46
+  Mapping Optimization:               23.18
+  -----------------------------------------
+  Overall Compile Time:               72.62
+  Overall Compile Wall Clock Time:    75.47
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+
+  Design (Hold)  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+  --------------------------------------------------------------------
+
+
+1

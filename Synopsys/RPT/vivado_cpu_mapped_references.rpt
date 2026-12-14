@@ -1,0 +1,29 @@
+ 
+****************************************
+Report : reference
+Design : vivado_cpu
+Version: W-2024.09-SP2
+Date   : Mon Dec 14 12:03:25 2026
+****************************************
+
+Attributes:
+    b - black box (unknown)
+   bo - allows boundary optimization
+    d - dont_touch
+   mo - map_only
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    s - synthetic operator
+    u - contains unmapped logic
+
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AND2_X1            NangateOpenCellLibrary     1.064000       5     5.320000
+INV_X1             NangateOpenCellLibrary     0.532000       2     1.064000
+NOR2_X1            NangateOpenCellLibrary     0.798000       2     1.596000
+bus_NrDevices4_NrHosts1_DataWidth32_AddressWidth32   606.480001       1   606.480001 h, n
+ibex_top_0_00000000_00000004_00000000_00000028_0_0_0_0_0_0_0_0_0_0_0_0_00100000_00000003_00100000_00100000 30746.408410       1 30746.408410 h, n
+-----------------------------------------------------------------------------
+Total 5 references                                  31360.868411
+1

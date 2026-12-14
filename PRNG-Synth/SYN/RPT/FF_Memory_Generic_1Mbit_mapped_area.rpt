@@ -1,0 +1,43 @@
+ 
+****************************************
+Report : area
+Design : FF_Memory_Generic_WORDS32768_WIDTH32
+Version: W-2024.09-SP2
+Date   : Wed Sep 30 18:22:34 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: $NANGATE_DIR/NangateopenCellLibrary_fast.db)
+
+Number of ports:                          128
+Number of nets:                       5089600
+Number of cells:                      5089536
+Number of combinational cells:        4040960
+Number of sequential cells:           1048576
+Number of macros/black boxes:               0
+Number of buf/inv:                     129071
+Number of references:                      25
+
+Combinational area:            4730386.231756
+Buf/Inv area:                   121048.353222
+Noncombinational area:         4741660.500000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:               9472046.731756
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area                Local cell area
+                                  ---------------------  ---------------------------------- 
+Hierarchical cell                 Absolute      Percent  Combi-        Noncombi-     Black-
+                                  Total         Total    national      national      boxes   Design
+--------------------------------  ------------  -------  ------------  ------------  ------  ---------
+FF_Memory_Generic_WORDS32768_WIDTH32 9472046.7318   100.0 4730386.2318 4741660.5000  0.0000  FF_Memory_Generic_WORDS32768_WIDTH32
+--------------------------------  ------------  -------  ------------  ------------  ------  ---------
+Total                                                    4730386.2318  4741660.5000  0.0000
+
+1

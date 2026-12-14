@@ -1,0 +1,3 @@
+dc_shell -xg -f SYN/BIN/present_ihp_syn.tcl | tee SYN/dc_shell_script.log
+
+

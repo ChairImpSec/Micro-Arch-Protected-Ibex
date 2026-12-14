@@ -84,53 +84,16 @@ module mem_prng (
   // ==========================================================================
   // Configuration Logic (MMIO)
   // ==========================================================================
-  // A 128-bit key / rounds field is still writable and read back for interface
-  // compatibility with mem_crypt, but it is NOT used by the masking datapath.
-  logic [31:0] master_key_0_q, master_key_1_q, master_key_2_q, master_key_3_q;
-  logic [ 2:0] additional_rounds_q;
-  logic [ 2:0] cfg_rounds_d;
-  logic        cfg_k0_en, cfg_k1_en, cfg_k2_en, cfg_k3_en, cfg_rounds_en;
-  logic        cfg_rvalid_next;
-  logic [31:0] cfg_rdata_next;
-
-  // Key 128-bit:
-  // 0x00: k0_low   (master_key_0)
-  // 0x04: k0_high  (master_key_1)
-  // 0x0C: k1_low   (master_key_2)
-  // 0x10: k1_high  (master_key_3)
-  assign cfg_k0_en     = (cfg_wr_en_i && cfg_req_i && cfg_addr_i[4:0] == 5'h00);
-  assign cfg_k1_en     = (cfg_wr_en_i && cfg_req_i && cfg_addr_i[4:0] == 5'h04);
-  assign cfg_k2_en     = (cfg_wr_en_i && cfg_req_i && cfg_addr_i[4:0] == 5'h0C);
-  assign cfg_k3_en     = (cfg_wr_en_i && cfg_req_i && cfg_addr_i[4:0] == 5'h10);
-  assign cfg_rounds_en = (!rst_ni) || (cfg_wr_en_i && cfg_req_i && cfg_addr_i[4:0] == 5'h08);
-
-  assign cfg_rounds_d = rst_ni ? cfg_wdata_i[2:0] : 3'd1;
-
-  DFFE_cell #(.N(32)) u_k0_reg     (.CK(clk_i), .D(cfg_wdata_i), .EN(cfg_k0_en),     .RST_N(rst_ni), .Q(master_key_0_q),     .QN());
-  DFFE_cell #(.N(32)) u_k1_reg     (.CK(clk_i), .D(cfg_wdata_i), .EN(cfg_k1_en),     .RST_N(rst_ni), .Q(master_key_1_q),     .QN());
-  DFFE_cell #(.N(32)) u_k2_reg     (.CK(clk_i), .D(cfg_wdata_i), .EN(cfg_k2_en),     .RST_N(rst_ni), .Q(master_key_2_q),     .QN());
-  DFFE_cell #(.N(32)) u_k3_reg     (.CK(clk_i), .D(cfg_wdata_i), .EN(cfg_k3_en),     .RST_N(rst_ni), .Q(master_key_3_q),     .QN());
-  DFFE_cell #(.N(3))  u_rounds_reg (.CK(clk_i), .D(cfg_rounds_d), .EN(cfg_rounds_en), .RST_N(1'b1),  .Q(additional_rounds_q), .QN());
-
-  // MMIO read path
-  always_ff @(posedge clk_i or negedge rst_ni) begin
-    if (!rst_ni) begin
-      cfg_rvalid_next <= 1'b0;
-      cfg_rdata_next  <= '0;
-    end else begin
-      cfg_rvalid_next <= cfg_req_i;
-      unique case (cfg_addr_i[4:0])
-        5'h00: cfg_rdata_next <= master_key_0_q;
-        5'h04: cfg_rdata_next <= master_key_1_q;
-        5'h08: cfg_rdata_next <= {29'b0, additional_rounds_q};
-        5'h0C: cfg_rdata_next <= master_key_2_q;
-        5'h10: cfg_rdata_next <= master_key_3_q;
-        default: cfg_rdata_next <= '0;
-      endcase
-    end
-  end
-  assign cfg_rvalid_o = cfg_rvalid_next;
-  assign cfg_rdata_o  = cfg_rdata_next;
+  // The basic (d+1-sharing) construction has nothing to configure: the mask is
+  // the fresh randomness rnd_i and the shares are stored in the two memories.
+  // The key/rounds registers of the block-cipher variant (mem_crypt) are NOT
+  // implemented here, because they are dead logic in this construction and
+  // dominate the adapter area. The bus interface is kept so that the wrapper's
+  // cipher-config range still completes: reads return 0 and rvalid follows req.
+  logic unused_cfg;
+  assign unused_cfg = &{1'b0, cfg_addr_i, cfg_wr_en_i, cfg_wdata_i[31:0]};
+  assign cfg_rvalid_o = cfg_req_i;
+  assign cfg_rdata_o  = 32'b0;
 
   // ==========================================================================
   // Masking datapath (no FSM, no RMW)

@@ -40,9 +40,9 @@ $(PROG).elf: $(OBJS) link.ld
 	rm $@.tmp
 
 %.mem: %.vmem
-	# 3. Flatten into 16384 words. We multiply the word address marker by 4 (* 4) 
-	# to place it correctly into the 65536-byte array before chunking it back out.
-	python3 -c "import sys; m=['00']*65536; a=[0]; [((a.__setitem__(0, int(p[0][1:], 16) * 4), [(m.__setitem__(a[0], b), a.__setitem__(0, a[0]+1)) for b in p[1:] if a[0]<65536]) if p[0].startswith('@') else [(m.__setitem__(a[0], b), a.__setitem__(0, a[0]+1)) for b in p if a[0]<65536]) for p in [l.split() for l in open('$<') if l.strip()]]; sys.stdout.write('\n'.join([''.join(m[i:i+4][::-1]) for i in range(0, 65536, 4)]) + '\n')" > $@
+	# 3. Flatten into 8192 words. We multiply the word address marker by 4 (* 4)
+	# to place it correctly into the 32768-byte array before chunking it back out.
+	python3 -c "import sys; m=['00']*32768; a=[0]; [((a.__setitem__(0, int(p[0][1:], 16) * 4), [(m.__setitem__(a[0], b), a.__setitem__(0, a[0]+1)) for b in p[1:] if a[0]<32768]) if p[0].startswith('@') else [(m.__setitem__(a[0], b), a.__setitem__(0, a[0]+1)) for b in p if a[0]<32768]) for p in [l.split() for l in open('$<') if l.strip()]]; sys.stdout.write('\n'.join([''.join(m[i:i+4][::-1]) for i in range(0, 32768, 4)]) + '\n')" > $@
 
 %.s:	%.elf
 	$(OBJDUMP) -dS $< > $@

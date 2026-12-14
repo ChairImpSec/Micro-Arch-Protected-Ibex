@@ -1,0 +1,83 @@
+ 
+****************************************
+Report : qor
+Design : LFSR_PRNGs_size32_start0
+Version: W-2024.09-SP2
+Date   : Tue Oct 13 17:30:43 2026
+****************************************
+
+
+  Timing Path Group 'clk'
+  -----------------------------------
+  Levels of Logic:               3.00
+  Critical Path Length:          0.18
+  Critical Path Slack:           3.29
+  Critical Path Clk Period:      3.50
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:         32
+  Hierarchical Port Count:        128
+  Leaf Cell Count:               4160
+  Buf/Inv Cell Count:              96
+  Buf Cell Count:                   8
+  Inv Cell Count:                  88
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:      3168
+  Sequential Cell Count:          992
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:     2691.653952
+  Noncombinational Area:  4485.823837
+  Buf/Inv Area:             53.200000
+  Total Buffer Area:             6.38
+  Total Inverter Area:          46.82
+  Macro/Black Box Area:      0.000000
+  Net Area:                  0.000000
+  -----------------------------------
+  Cell Area:              7177.477789
+  Design Area:            7177.477789
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:          4163
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: build-host
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    0.04
+  Logic Optimization:                  0.63
+  Mapping Optimization:                1.99
+  -----------------------------------------
+  Overall Compile Time:               13.30
+  Overall Compile Wall Clock Time:    16.34
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+
+  Design (Hold)  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+  --------------------------------------------------------------------
+
+
+1

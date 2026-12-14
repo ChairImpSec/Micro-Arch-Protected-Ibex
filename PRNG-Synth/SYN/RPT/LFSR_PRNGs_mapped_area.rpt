@@ -1,0 +1,75 @@
+ 
+****************************************
+Report : area
+Design : LFSR_PRNGs_size32_start0
+Version: W-2024.09-SP2
+Date   : Tue Oct 13 17:30:42 2026
+****************************************
+
+Library(s) Used:
+
+    NangateOpenCellLibrary (File: $NANGATE_DIR/NangateopenCellLibrary_fast.db)
+
+Number of ports:                          163
+Number of nets:                          4291
+Number of cells:                         4192
+Number of combinational cells:           3168
+Number of sequential cells:               992
+Number of macros/black boxes:               0
+Number of buf/inv:                         96
+Number of references:                      32
+
+Combinational area:               2691.653952
+Buf/Inv area:                       53.200000
+Noncombinational area:            4485.823837
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                  7177.477789
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  ---------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-     Noncombi-  Black-
+                                  Total      Total    national   national   boxes   Design
+--------------------------------  ---------  -------  ---------  ---------  ------  ---------------------
+LFSR_PRNGs_size32_start0          7177.4778    100.0     0.0000     0.0000  0.0000  LFSR_PRNGs_size32_start0
+lfsrs[0].lfsr_inst                 222.9080      3.1    82.7260   140.1820  0.0000  LFSR_PRNG_SELCONFIG0
+lfsrs[10].lfsr_inst                224.5040      3.1    84.3220   140.1820  0.0000  LFSR_PRNG_SELCONFIG10
+lfsrs[11].lfsr_inst                224.5040      3.1    84.3220   140.1820  0.0000  LFSR_PRNG_SELCONFIG11
+lfsrs[12].lfsr_inst                224.7700      3.1    84.5880   140.1820  0.0000  LFSR_PRNG_SELCONFIG12
+lfsrs[13].lfsr_inst                225.0360      3.1    84.8540   140.1820  0.0000  LFSR_PRNG_SELCONFIG13
+lfsrs[14].lfsr_inst                223.9720      3.1    83.7900   140.1820  0.0000  LFSR_PRNG_SELCONFIG14
+lfsrs[15].lfsr_inst                225.0360      3.1    84.8540   140.1820  0.0000  LFSR_PRNG_SELCONFIG15
+lfsrs[16].lfsr_inst                223.9720      3.1    83.7900   140.1820  0.0000  LFSR_PRNG_SELCONFIG16
+lfsrs[17].lfsr_inst                224.2380      3.1    84.0560   140.1820  0.0000  LFSR_PRNG_SELCONFIG17
+lfsrs[18].lfsr_inst                224.7700      3.1    84.5880   140.1820  0.0000  LFSR_PRNG_SELCONFIG18
+lfsrs[19].lfsr_inst                224.2380      3.1    84.0560   140.1820  0.0000  LFSR_PRNG_SELCONFIG19
+lfsrs[1].lfsr_inst                 225.0360      3.1    84.8540   140.1820  0.0000  LFSR_PRNG_SELCONFIG1
+lfsrs[20].lfsr_inst                223.7060      3.1    83.5240   140.1820  0.0000  LFSR_PRNG_SELCONFIG20
+lfsrs[21].lfsr_inst                223.4400      3.1    83.2580   140.1820  0.0000  LFSR_PRNG_SELCONFIG21
+lfsrs[22].lfsr_inst                223.9720      3.1    83.7900   140.1820  0.0000  LFSR_PRNG_SELCONFIG22
+lfsrs[23].lfsr_inst                224.5040      3.1    84.3220   140.1820  0.0000  LFSR_PRNG_SELCONFIG23
+lfsrs[24].lfsr_inst                225.0360      3.1    84.8540   140.1820  0.0000  LFSR_PRNG_SELCONFIG24
+lfsrs[25].lfsr_inst                223.1740      3.1    82.9920   140.1820  0.0000  LFSR_PRNG_SELCONFIG25
+lfsrs[26].lfsr_inst                223.9720      3.1    83.7900   140.1820  0.0000  LFSR_PRNG_SELCONFIG26
+lfsrs[27].lfsr_inst                224.2380      3.1    84.0560   140.1820  0.0000  LFSR_PRNG_SELCONFIG27
+lfsrs[28].lfsr_inst                225.0360      3.1    84.8540   140.1820  0.0000  LFSR_PRNG_SELCONFIG28
+lfsrs[29].lfsr_inst                224.5040      3.1    84.3220   140.1820  0.0000  LFSR_PRNG_SELCONFIG29
+lfsrs[2].lfsr_inst                 223.4400      3.1    83.2580   140.1820  0.0000  LFSR_PRNG_SELCONFIG2
+lfsrs[30].lfsr_inst                224.7700      3.1    84.5880   140.1820  0.0000  LFSR_PRNG_SELCONFIG30
+lfsrs[31].lfsr_inst                224.2380      3.1    84.0560   140.1820  0.0000  LFSR_PRNG_SELCONFIG31
+lfsrs[3].lfsr_inst                 224.2380      3.1    84.0560   140.1820  0.0000  LFSR_PRNG_SELCONFIG3
+lfsrs[4].lfsr_inst                 224.5040      3.1    84.3220   140.1820  0.0000  LFSR_PRNG_SELCONFIG4
+lfsrs[5].lfsr_inst                 223.9720      3.1    83.7900   140.1820  0.0000  LFSR_PRNG_SELCONFIG5
+lfsrs[6].lfsr_inst                 224.2380      3.1    84.0560   140.1820  0.0000  LFSR_PRNG_SELCONFIG6
+lfsrs[7].lfsr_inst                 224.5040      3.1    84.3220   140.1820  0.0000  LFSR_PRNG_SELCONFIG7
+lfsrs[8].lfsr_inst                 224.2380      3.1    84.0560   140.1820  0.0000  LFSR_PRNG_SELCONFIG8
+lfsrs[9].lfsr_inst                 224.7700      3.1    84.5880   140.1820  0.0000  LFSR_PRNG_SELCONFIG9
+--------------------------------  ---------  -------  ---------  ---------  ------  ---------------------
+Total                                                 2691.6540  4485.8238  0.0000
+
+1
